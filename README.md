@@ -4,6 +4,7 @@ Work on planets around other stars with public data: which "planets" are somethi
 
 | Folder | What is in it |
 |---|---|
+| [hidden-white-dwarfs](hidden-white-dwarfs/README.md) | Two old white dwarfs hiding behind red dwarfs, 181 and 379 light years away, one of them in a triple. Their orbits are in Gaia DR4; that they eclipse, and so must be white dwarfs, I found reported nowhere |
 | [front-or-behind](front-or-behind/README.md) | 43 open TESS planet candidates where the dip is a star passing **behind**, not a planet in front. Shown with the speeds of Gaia's fourth release. Three of the hidden stars are white dwarfs; weighed, and their temperature measured |
 | [planet-clocks](planet-clocks/README.md) | Fresh timetables for 50 planets whose public ones have run off, with 10,305 crossings for 2027 |
 | [once-seen-planets](once-seen-planets/README.md) | The length of the year for 171 stars whose planet candidate had been seen crossing only once or twice, and what each one really is |
