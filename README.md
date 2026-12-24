@@ -1,0 +1,17 @@
+# Planet finds
+
+Work on planets around other stars with public data: which "planets" are something else, when the real ones cross their star, and how long a year is for some that were seen only once.
+
+| Folder | What is in it |
+|---|---|
+| [front-or-behind](front-or-behind/README.md) | 43 open TESS planet candidates where the dip is a star passing **behind**, not a planet in front. Shown with the speeds of Gaia's fourth release. Three of the hidden stars are white dwarfs; weighed, and their temperature measured |
+| [planet-clocks](planet-clocks/README.md) | Fresh timetables for 50 planets whose public ones have run off, with 10,305 crossings for 2027 |
+| [once-seen-planets](once-seen-planets/README.md) | The length of the year for 171 stars whose planet candidate had been seen crossing only once or twice, and what each one really is |
+
+None of this is a discovery of a new confirmed planet. Every page says who was first, what was tested, what failed and what is still open.
+
+`code/` holds the main programs, as they were run. They expect a local copy of the public data and are there to be read, not as a finished tool.
+
+If you find a mistake, or know an earlier publication of anything here, please open an issue. Corrections are made in the open.
+
+*Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
