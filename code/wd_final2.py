@@ -4,7 +4,7 @@ E={o['tic']:o for o in json.load(open('wd/eval.json'))}; S={o['sid']:o for o in 
 def light(t):
     Z=np.load(f'wd/lc/{t}.npz'); o=[]
     for k in Z.files:
-        a=Z[k]; T=a[0]+(2457000 if np.nanmedian(a[0])<1e6 else 0); g=np.isfinite(T)&np.isfinite(a[1]); T,y=T[g],a[1][g]; y=y/np.median(y); o.append((k,T,y))
+        a=Z[k]; T=a[0]+(2457000 if np.nanmedian(a[0])<1e6 else 0); g=np.isfinite(T)&np.isfinite(a[1]); T,y=T[g],a[1][g]; y=y/np.median(y) if len(y) else y; (o.append((k,T,y)) if len(T)>=50 else None)
     return o
 def passages(L,P,T0,ph,D,off=0,shape=None):
     v=[]

@@ -34,11 +34,11 @@ The second one is a **triple**: a red dwarf of magnitude 15.6 (Gaia DR3 35165628
 
 ## How they were found, and the tests
 
-I took 4,857 stars from Gaia DR4 (no bigger than the Sun, almost round speed orbit, companion between 0.35 and 1.5 Suns) and looked in the TESS light for a dip at the moment when the companion is behind and none in front. So far 2,482 stars had usable light (the search is still running; this number will grow).
+I took 4,857 stars from Gaia DR4 (no bigger than the Sun, almost round speed orbit, companion between 0.35 and 1.5 Suns) and looked in the TESS light for a dip at the moment when the companion is behind and none in front. The search is finished: 4,663 stars had usable light.
 
-- **5 pass every test.** Three were known or suspected: TOI-5307, TOI-6493 (see [front-or-behind](../front-or-behind/README.md)) and TOI-6936 (published). The program was not told about them. The other two are these.
-- **Same search with the light turned upside down** (2,698 stars): 0 pass.
-- **Same search with the orbit turned by a random amount** (2,594 stars): 14 pass, 4 of them with a dip under 10 parts per thousand. All of these are ordinary eclipses that fall in front when the true orbit is used. So noise doesn't make this signal. A wrong clock could, and the clocks are good to better than an hour and a half.
+- **8 pass the program's tests.** Four of them were known or suspected before: TOI-5307, TOI-5761 and TOI-6493 (see [front-or-behind](../front-or-behind/README.md)) and TOI-6936 (published). The program was not told about them. Two more turned out to be ordinary double stars when I looked closer: TIC 259128739 (its dip of about 3% is just what a normal star of half a Sun would give) and TIC 268018657 (a rounded dip on a stretched orbit, which can hide a normal star on one side only). The last two are the ones on this page.
+- **Same search with the light turned upside down** (4,663 stars): 1 passes, a weak one: TIC 152797632, two passages only and 19 days away from the right moment.
+- **Same search with the orbit turned by a random amount** (4,663 stars): 19 pass, 5 of them with a dip under 10 parts per thousand. All of these are ordinary eclipses that fall in front when the true orbit is used. So noise doesn't make this signal. A wrong clock could, and the clocks are good to better than an hour and a half.
 - **Pictures.** For the first star the TESS pictures put the dip on the star itself (2 arcseconds off, 1.5 errors). For the second they are only just good enough (9 arcseconds off, 2.9 errors); there the match with the star's own orbit is the real proof.
 - **A separate checker** with its own programs tried to break both. The first holds. The second holds with Gaia and TESS together; TESS alone would not prove it.
 
