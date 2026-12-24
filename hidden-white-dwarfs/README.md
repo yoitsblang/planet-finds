@@ -42,6 +42,13 @@ I took 4,857 stars from Gaia DR4 (no bigger than the Sun, almost round speed orb
 - **Pictures.** For the first star the TESS pictures put the dip on the star itself (2 arcseconds off, 1.5 errors). For the second they are only just good enough (9 arcseconds off, 2.9 errors); there the match with the star's own orbit is the real proof.
 - **A separate checker** with its own programs tried to break both. The first holds. The second holds with Gaia and TESS together; TESS alone would not prove it.
 
+## Two more looks, on the same day
+
+Both use brightness data that played no part in finding the pairs. The forecast for blue-green light was on this page before I looked; the one for Gaia's own colours I had only written in my notes.
+
+- **Gaia's own brightness.** Gaia happened to measure the first star four times during a dip. Compared with its own measurements a few hours earlier or later, the star is fainter all four times: by **8.5 ± 1.7** parts per thousand in Gaia's wide band (forecast 5 to 7.5), 17 ± 5 in blue (8 to 13) and 4 ± 2 in red (4 to 5.5). Deepest in blue, as it should be for a white dwarf that is hotter than the red dwarf. **But:** the rule I had written first, a comparison with all other measurements, gave no clear answer, because the star itself slowly changes. I chose the comparison in pairs after I had seen the numbers. From the star's own normal jumps, luck would do this about once in 130 tries. So this supports the result and doesn't prove it. The second star was never measured during a dip.
+- **ASAS-SN** (small telescopes on the ground, blue-green light): 6.8 ± 9.9 parts per thousand. Too noisy to say anything.
+
 ## What was wrong on the way
 
 - I first called these two "on no list". That is wrong. **Gaia DR4 lists both orbits**, and the public [GAMS catalogue](https://gams-triage.org) ([Shahaf et al. 2026](https://arxiv.org/abs/2612.15890)) already shows that the companions are very unlikely to be normal stars. It does not mention eclipses or white dwarfs for them.
@@ -57,8 +64,8 @@ What seems to be new here: that both pairs eclipse with the hidden star behind, 
 - The temperatures come from one colour only. They assume a hydrogen surface and a normal cooling history. In pairs this close the two stars once shared one gas envelope, so the ages are rough.
 - The start and end of the dips are too quick for these TESS data (one point every 3 to 30 minutes). A box fits better than a V, but only mildly for the second star.
 
-**A test for observers.** If this is right, the dip of the first star is much deeper in blue-green light (g filter, about 10 to 17 parts per thousand; V filter, 9 to 13) than in the near infrared of TESS (5.4), because the white dwarf is hotter than the red dwarf. It lasts 33 minutes and comes every 1.4834 days. That is in reach of a telescope of about one metre. Written down here on 24 December 2026, before anyone has looked. (`wd_colour.py`, from the Montreal models; the star's own V brightness is worked out from Gaia colours.)
+**A test for observers.** If this is right, the dip of the first star is much deeper in blue-green light (g filter, about 10 to 17 parts per thousand; V filter, 9 to 13) than in the near infrared of TESS (5.4), because the white dwarf is hotter than the red dwarf. It lasts 33 minutes and comes every 1.4834 days. That is in reach of a telescope of about one metre. Written down here on 24 December 2026; see the first look above. (`wd_colour.py`, from the Montreal models; the star's own V brightness is worked out from Gaia colours.)
 
-Data: Gaia DR4 (ESA), TESS light curves of the MIT Quick-Look Pipeline from MAST, white dwarf models of the Montreal group (Bédard et al. 2020). Programs: `code/wd_*.py`.
+Data: Gaia DR4 (ESA), TESS light curves of the MIT Quick-Look Pipeline from MAST, ASAS-SN Sky Patrol V3 (Shappee et al. 2014, Kochanek et al. 2017; it also served the Gaia brightness data), white dwarf models of the Montreal group (Bédard et al. 2020). Programs: `code/wd_*.py`.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
