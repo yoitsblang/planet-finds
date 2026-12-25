@@ -27,7 +27,7 @@ Positions and numbers: [stars.csv](stars.csv).
 - A second, separate check with its own programs tried to break this. It confirmed the line in the last four stars; the first one was checked the same way earlier. What it broke is left out here or listed below.
 
 ## Extra: three of them have a second, steady light
-Gaia measures positions so finely that a double source wobbles when only one half fades. J1108-4952, J0649-2208 and J0512+1641 do this: a steady light sits at least 9 to 13 thousandths of an arcsecond from the star. It may be a companion, starlight scattered by dust, or the gas itself. J1405-6438 shows nothing like it, and the hint in J1838+0818 did not hold up. Of 15 look-alikes I could measure, 14 show nothing and one is probably a blend of two stars. (Eight more were still downloading when this was written, and one could not be fitted.)
+Gaia measures positions so finely that a double source wobbles when only one half fades. J1108-4952, J0649-2208 and J0512+1641 do this: a steady light sits at least 9 to 13 thousandths of an arcsecond from the star. It may be a companion, starlight scattered by dust, or the gas itself. J1405-6438 shows nothing like it, and the hint in J1838+0818 did not hold up. Of the 24 look-alikes, 23 could be measured. 22 don't pass the same mark (two of those have a weak, messy hint), and the one that does is probably a blend of two stars.
 
 ## Extra: one of them has a rhythm
 ![J1838+0818 folded on 230 days](clock_230_days.png)
