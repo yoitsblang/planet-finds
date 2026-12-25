@@ -2,7 +2,7 @@
 
 Five dusty stars dim and brighten, mostly without a clear pattern, by a factor of 3 to 12 in five years. Gaia took small spectra of them every few weeks. In each one, a line of glowing oxygen (doubly ionised, 500.7 nm) stays the same, within the errors, while the starlight goes up and down.
 
-**What that means:** the oxygen gas is not part of what is changing. If dust in front of the star causes the fading, the gas lies outside the shadow. **What these stars are is not known.** One ordinary spectrum of each would probably tell.
+**What that means:** the oxygen gas is not part of what is changing. In three of the five, something in front of the star seems to cause the fading (see the curtain table below), so the gas would lie outside the shadow. **What these stars are is not known.** One ordinary spectrum of each would probably tell.
 
 ![Top: the fading. Bottom: the steady glow](steady_glow.png)
 
@@ -26,22 +26,39 @@ Positions and numbers: [stars.csv](stars.csv).
 - **Not distant galaxies.** They move across the sky, and the oxygen line is not shifted.
 - A second, separate check with its own programs tried to break this. It confirmed the line in the last four stars; the first one was checked the same way earlier. What it broke is left out here or listed below.
 
+## Extra: in three of them it looks like a curtain
+The NEOWISE satellite watched the same stars in heat light (3.4 and 4.6 microns), twice a year from 2014 to 2024. If the star itself changed, its warm dust should brighten and dim with it. If something passes in front of the star, the dust goes on glowing.
+
+| Star | Heat against visible light (0 = does not follow, 1 = follows fully) | Largest value the data allow | |
+|---|---|---|---|
+| J1108-4952 | 0.04 ± 0.10 | about 0.4 | curtain |
+| J1405-6438 | -0.13 ± 0.05 | about 0.3 | curtain |
+| J0512+1641 | -0.08 ± 0.03 | about 0.25 | curtain |
+| J0649-2208 | unclear | | undecided |
+| J1838+0818 | has its own rhythm, see below | | neither |
+
+The rule (below 0.25 = curtain, above 0.5 = the star itself) was written down before the data were fetched. The heat light is not constant either, it varies by 0.3 to 0.5 magnitudes in its own way. So "something blocks our view" fits best, but it is not proven.
+
 ## Extra: three of them have a second, steady light
 Gaia measures positions so finely that a double source wobbles when only one half fades. J1108-4952, J0649-2208 and J0512+1641 do this: a steady light sits at least 9 to 13 thousandths of an arcsecond from the star. It may be a companion, starlight scattered by dust, or the gas itself. J1405-6438 shows nothing like it, and the hint in J1838+0818 did not hold up. Of the 24 look-alikes, 23 could be measured. 22 don't pass the same mark (two of those have a weak, messy hint), and the one that does is probably a blend of two stars.
 
-## Extra: one of them has a rhythm
-![J1838+0818 folded on 230 days](clock_230_days.png)
+## Extra: one of them has a rhythm, in visible light and in heat
+![J1838+0818 folded on 230 days, visible light and heat light](clock_230_days.png)
 
-J1838+0818 gets brighter about every 230 days. The clock was set with the ZTF telescope alone (2018 to 2025). Gaia's visits from before that time were bright in the predicted window too.
-- How sure: slow random flickering would do as well as this about 0.7 percent of the time (0 to 1.7). Gaia's older visits cover only three passes, which gives a chance of 1 to 5 percent on their own. Good, not final.
-- **A test anyone can do:** the star should be bright around late September 2027, give or take about three weeks.
-- The nine deep fadings all fell outside the 100 days after a peak. I noticed that after looking, so it is a hint and no more.
+J1838+0818 gets brighter about every 230 days. The clock was set with the ZTF telescope alone (2018 to 2025). Two satellites that were not used to set it agree:
+- **Gaia (2014 to 2018, visible light)** saw it bright in the predicted window. That covers only three passes, so by itself it is weak (chance 1 to 5 percent).
+- **NEOWISE (2014 to 2024, heat light)** shows the same 230-day rhythm, and stronger: the heat swings by up to 1.4 magnitudes, and the clock explains 77 percent of it. Random flickering does that at most 3 times in 100,000. Each half of the years gives it separately. The heat data alone could not tell 230 days from about 884 or 102, because there are only two visits a year. The period comes from ZTF.
+- Within the cycle, the heat is brightest roughly 30 to 45 days before the visible light.
+- The colour of the heat hardly changes, so it looks like a changing amount of very hot dust, not dust that warms and cools.
+- **A test anyone can do:** the star should be bright in visible light around late September 2027, give or take about three weeks.
+- The nine deep fadings all fell outside the 100 days after a visible peak, in the part of the cycle where the heat is rising or high. I noticed that after looking, so it is a hint and no more.
+- **What drives the clock is not known.** A companion on an orbit is one idea. I looked for its pull in Gaia's positions and found nothing: data with no orbit in them give as big a wobble about half the time. It is not a pulsating red giant: it is far too faint for that.
 
 ## What this does not show
 - **Not what they are.** Best guesses: young star or interacting pair for J1405-6438; an evolved pair with a dusty disc, or else a young star, for J0649-2208 and J0512+1641; open for the other two. They need not be one family.
 - **Not that they are new emission stars.** Gaia lists all five. The steady oxygen line is what I found on no list.
 - **Not that they are planetary nebulae.** No nebula shows in sky pictures.
-- **Not proven dust.** They do have the infrared glow of warm dust, and dust is the simplest reason for the fading.
+- **Not proven dust.** They do have the infrared glow of warm dust, and dust is the simplest reason for the fading. In J0512+1641 the fading is nearly grey, so it would have to be coarse dust.
 - Distances are uncertain, because the second light disturbs Gaia's measurement in three of them.
 - A steady hydrogen line shows clearly only in J0649-2208 and J1405-6438.
 - I could not search SIMBAD or the AAVSO's star index with a program. A search of the web, NED and my collection of papers found no study of any of them. That is a weak check. If you know one, please open an issue.
@@ -50,6 +67,6 @@ J1838+0818 gets brighter about every 230 days. The clock was set with the ZTF te
 ## A known star that may be alike
 [WeSb 1](https://arxiv.org/abs/2410.03589) is the middle star of a planetary nebula. It fades without a pattern, has dust, and has a dense core of glowing gas. I predicted that Gaia would show its oxygen line as steady too. My own test missed it (1.4 sigma), but that test turned out to be too weak for a star this bright. The second check, with a better method, gets 4.0 sigma. So: consistent, not confirmed.
 
-Programs: [`code/steady_glow/`](../code/steady_glow). Rules were written before looking, and failed ones are reported above. Data: ESA/Gaia/DPAC (DR3 and DR4), ZTF/IRSA, 2MASS, WISE.
+Programs: [`code/steady_glow/`](../code/steady_glow). Rules were written before looking, and failed ones are reported above. Data: ESA/Gaia/DPAC (DR3 and DR4), ZTF/IRSA, 2MASS, WISE and NEOWISE.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
