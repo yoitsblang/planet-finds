@@ -45,7 +45,9 @@ Gaia measures positions so finely that a double source wobbles when only one hal
 ## Extra: one of them has a rhythm, in visible light and in heat
 ![J1838+0818 folded on 230 days, visible light and heat light](clock_230_days.png)
 
-J1838+0818 gets brighter about every 230 days. The clock was set with the ZTF telescope alone (2018 to 2025). Two satellites that were not used to set it agree:
+**Correction, 25 December 2026: the Gaia team listed this rhythm first.** The table of young stars in Gaia DR4 (`vari_yso`) gives J1838+0818 a repeat time of 228.0 days and the class QPD, which normally stands for "quasi-periodic dipper", a star that is dimmed again and again on a loose clock. I found the rhythm on my own in ZTF data and only looked in that table after this page was up. What the parts below add is that the clock keeps going in ZTF until 2025 and that the heat light follows it too.
+
+J1838+0818 gets brighter about every 230 days. The clock here was set with the ZTF telescope alone (2018 to 2025). Two satellites that were not used to set it agree:
 - **Gaia (2014 to 2018, visible light)** saw it bright in the predicted window. That covers only three passes, so by itself it is weak (chance 1 to 5 percent).
 - **NEOWISE (2014 to 2024, heat light)** shows the same 230-day rhythm, and stronger: the heat swings by up to 1.4 magnitudes, and the clock explains 77 percent of it. Random flickering does that at most 3 times in 100,000. Each half of the years gives it separately. The heat data alone could not tell 230 days from about 884 or 102, because there are only two visits a year. The period comes from ZTF.
 - Within the cycle, the heat is brightest roughly 30 to 45 days before the visible light.
@@ -56,7 +58,7 @@ J1838+0818 gets brighter about every 230 days. The clock was set with the ZTF te
 
 ## What this does not show
 - **Not what they are.** Best guesses: young star or interacting pair for J1405-6438; an evolved pair with a dusty disc, or else a young star, for J0649-2208 and J0512+1641; open for the other two. They need not be one family.
-- **Not that they are new emission stars.** Gaia lists all five. The steady oxygen line is what I found on no list.
+- **Not that they are new emission stars or new variable stars.** Gaia lists all five as both, and gives the 228-day rhythm of J1838+0818. The steady oxygen line is what I found on no list.
 - **Not that they are planetary nebulae.** No nebula shows in sky pictures.
 - **Not proven dust.** They do have the infrared glow of warm dust, and dust is the simplest reason for the fading. In J0512+1641 the fading is nearly grey, so it would have to be coarse dust.
 - Distances are uncertain, because the second light disturbs Gaia's measurement in three of them.
