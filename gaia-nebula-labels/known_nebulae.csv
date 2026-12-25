@@ -1,0 +1,129 @@
+nebula,hash_status,ra_deg,dec_deg,gaia_dr4_source_id,separation_arcsec,g_mag,label_dr3,label_dr4,dr4_flag,dr4_nebula_score,dr4_table,oxygen_and_hydrogen_lines_seen
+Abell 48,true,280.69547,-3.22147,4258557110213184896,0.12,16.776,PlanetaryNebula,wN,0,0.02,ap_emission,no
+Ap 1-12,true,272.89621,-28.37695,4050854450293755136,0.22,13.366,,beStar,1,0.15,ap_emission,no
+BD+30 3639,true,293.68848,30.51637,2032744769234150016,0.15,10.359,,wC,4,0.22,ap_emission,no
+BMP J1643-5129,true,250.84836,-51.49127,5937189621284937216,0.52,16.412,,TTauri,4,0.08,ap_emission,no
+BMP J1733-4657,true,263.36581,-46.96606,5951662286640985216,0.98,16.298,,beStar,3,0.01,ap_emission,no
+CTSS 2,true,282.69516,12.62506,4504643171308707072,0.55,16.525,PlanetaryNebula,beStar,4,0.31,ap_emission,yes
+GLIPN J1530â5557,true,232.67336,-55.95766,5883716385032254720,0.28,17.772,,TTauri,2,0.0,ap_emission,no spectrum looked at
+H 1-2,true,252.22537,-35.78584,,0.22,14.794,PlanetaryNebula,,,,,no spectrum looked at
+H 1-32,true,266.52636,-34.06265,,0.42,16.207,PlanetaryNebula,,,,,no
+H 1-34,true,267.03195,-22.77987,,0.08,17.515,PlanetaryNebula,,,,,yes
+H 1-4,true,253.40445,-31.67584,,0.19,15.678,PlanetaryNebula,,,,,no
+H 1-46,true,269.76038,-32.36206,,0.27,15.224,PlanetaryNebula,,,,,yes
+H 1-54,true,271.78015,-29.21843,,0.58,15.026,PlanetaryNebula,,,,,no spectrum looked at
+H 1-58,true,272.30765,-26.04133,,0.19,15.435,PlanetaryNebula,,,,,no
+H 1-63,true,274.08057,-30.12666,4049624646596477312,0.20,13.490,,TTauri,4,0.04,ap_emission,no spectrum looked at
+H 1-9,true,260.38290,-30.34676,,0.39,14.844,PlanetaryNebula,,,,,yes
+H 2-24,true,267.15207,-24.27618,4068460101018255744,0.61,16.213,,TTauri,3,0.1,ap_emission,no
+HFG 1,true,45.94596,64.90983,,0.04,13.978,PlanetaryNebula,,,,,no
+HaWe 3,true,49.14183,46.89372,434853485833190528,0.10,17.896,,TTauri,3,0.03,ap_emission,no spectrum looked at
+Hen 2-107,true,214.68057,-63.11930,5854138766383247232,0.67,14.662,,PlanetaryNebula,2,0.73,ap_emission,no
+Hen 2-108,true,214.53703,-52.17771,5897352631316651264,0.24,12.692,,beStar,1,0.03999999910593033,known-issue file,no
+Hen 2-113,true,224.97301,-54.30200,,0.55,11.596,PlanetaryNebula,,,,,no
+Hen 2-118,true,226.55721,-42.99902,,0.19,14.511,PlanetaryNebula,,,,,no spectrum looked at
+Hen 2-306,true,269.14044,-43.05525,5956267659817411712,0.36,15.505,,beStar,0,0.1599999964237213,known-issue file,yes
+Hen 2-41,true,151.84837,-63.90835,,0.06,15.551,PlanetaryNebula,,,,,no spectrum looked at
+Hen 2-436,true,293.02792,-34.21595,6744366945682210560,0.15,14.947,PlanetaryNebula,TTauri,4,0.17,ap_emission,yes
+Hen 2-55,true,162.18008,-56.05267,5352847947540781568,0.02,17.044,PlanetaryNebula,TTauri,4,0.28999999165534973,known-issue file,no
+Hen 2-62,true,169.42982,-70.82567,,0.24,15.030,PlanetaryNebula,,,,,yes
+Hen 2-97,true,206.34331,-71.48226,,0.16,13.986,PlanetaryNebula,,,,,yes
+Hen 2-99,true,208.12785,-66.39069,5851865148069389568,0.15,13.185,PlanetaryNebula,wC,1,0.18000000715255737,known-issue file,no
+Hen 3-1312,true,255.76196,-53.93171,,0.10,11.146,PlanetaryNebula,,,,,no
+Hen 3-1333,true,257.25388,-56.91340,,0.28,11.404,PlanetaryNebula,,,,,no
+HuDo 1,true,294.71722,25.09240,,0.48,17.049,PlanetaryNebula,,,,,no
+IC 1297,true,289.34775,-39.61289,6714803311390242048,0.18,15.742,,beStar,3,0.41,ap_emission,no
+IC 1747,true,29.39900,63.32170,511904404556131200,0.60,15.818,,PlanetaryNebula,1,0.84,ap_emission,no
+IC 4997,true,305.03646,16.73156,1808888702934248704,0.09,11.800,PlanetaryNebula,beStar,4,0.15000000596046448,known-issue file,yes
+IRAS 21282+5050,true,322.49349,51.06654,2171652769005709568,0.78,13.834,PlanetaryNebula,PlanetaryNebula,2,0.78,ap_emission,no
+K 3-49,true,298.50260,33.37014,,0.19,16.520,PlanetaryNebula,,,,,no
+K 3-5,true,277.94098,4.08587,4283434037501295744,0.14,17.625,,TTauri,4,0.25,ap_emission,no
+K 3-69,true,85.34228,39.25225,,0.22,17.138,PlanetaryNebula,,,,,yes
+K 4-8,true,283.58334,-8.79255,,0.25,16.229,PlanetaryNebula,,,,,no spectrum looked at
+K 5-28,true,259.05942,-30.92661,5980676371346246144,0.75,17.295,PlanetaryNebula,beStar,4,0.25,ap_emission,yes
+Kn 100,true,252.25667,-38.46194,5970911127486802816,0.30,17.282,PlanetaryNebula,TTauri,2,0.05,ap_emission,yes
+Kn 15,true,295.16800,29.50292,2031657180462828288,0.25,17.713,,PlanetaryNebula,4,0.4099999964237213,known-issue file,no spectrum looked at
+M 1-77,true,319.78067,46.31312,1971995510535755648,0.13,11.953,,PlanetaryNebula,2,0.79,ap_emission,no
+M 2-2,true,63.31269,56.94947,469056092819323392,0.37,15.841,,beStar,3,0.06,ap_emission,no
+M 2-29,true,271.67026,-26.91554,4063244773875284224,0.71,14.435,PlanetaryNebula,TTauri,4,0.11,ap_emission,yes
+M 2-39,true,275.50479,-24.17783,4089299595925528832,0.26,14.440,PlanetaryNebula,TTauri,4,0.27,ap_emission,yes
+M 3-27,true,276.95114,14.48502,4509558434941251584,0.23,13.254,PlanetaryNebula,HerbigStar,4,0.35,ap_emission,yes
+M 3-30,true,280.31200,-15.56150,4100345805124045696,0.30,17.868,,PlanetaryNebula,4,0.43,ap_emission,no spectrum looked at
+M 3-31,true,281.00735,-19.91459,,0.26,14.836,PlanetaryNebula,,,,,no spectrum looked at
+M 3-38,true,260.26859,-29.04978,,0.51,16.994,PlanetaryNebula,,,,,yes
+M 4-18,true,66.46180,60.12020,,0.06,13.694,PlanetaryNebula,,,,,no
+MPA J1618-4551,true,244.60712,-45.85673,5990431204071731328,0.11,17.091,HerbigStar,TTauri,4,0.02,ap_emission,no
+MPA J1746-3412,true,266.57700,-34.21030,4041758053185606656,0.18,15.576,,beStar,2,0.06,ap_emission,no
+MPA J1817-0856,true,274.27175,-8.94706,4157866790265313152,0.56,17.964,,TTauri,2,0.07000000029802322,known-issue file,no spectrum looked at
+Me 1-1,true,294.79089,15.94670,4318785810234714752,0.13,12.552,,PlanetaryNebula,2,0.77,ap_emission,no
+NGC 1501,true,61.74750,60.92061,473712872456844544,0.02,14.249,PlanetaryNebula,PlanetaryNebula,1,0.8399999737739563,known-issue file,no
+NGC 2371-72,true,111.39450,29.49067,885587110718845568,0.14,14.808,PlanetaryNebula,PlanetaryNebula,2,0.78,ap_emission,no
+NGC 2452,true,116.85937,-27.33532,5601582285451511040,0.42,17.205,,beStar,4,0.28999999165534973,known-issue file,no
+NGC 40,true,3.25426,72.52197,537481007814722688,0.18,11.474,PlanetaryNebula,PlanetaryNebula,2,0.7699999809265137,known-issue file,no
+NGC 5189,true,203.38739,-65.97408,5863702868275424384,0.91,14.476,PlanetaryNebula,PlanetaryNebula,1,0.8299999833106995,known-issue file,no
+NGC 6369,true,262.33517,-23.75951,4111368477921050368,0.59,15.356,PlanetaryNebula,PlanetaryNebula,0,0.8899999856948853,known-issue file,no
+NGC 6751,true,286.48151,-5.99248,4206136209740612352,0.69,13.698,wN,wN,4,0.2199999988079071,known-issue file,no spectrum looked at
+NGC 6804,true,292.89642,9.22533,4296362443149857920,0.12,14.015,,PlanetaryNebula,2,0.75,ap_emission,no spectrum looked at
+NGC 6833,true,297.44406,48.96114,,0.12,13.051,PlanetaryNebula,,,,,yes
+NGC 6905,true,305.59558,20.10467,1816547660416810880,0.88,14.597,PlanetaryNebula,PlanetaryNebula,0,0.93,ap_emission,no
+NGC 7026,true,316.57738,47.85186,2165238733564304768,0.05,15.517,,PlanetaryNebula,4,0.5199999809265137,known-issue file,no
+PB 6,true,153.31645,-50.33313,5358679035649615232,0.26,17.166,,beStar,3,0.23000000417232513,known-issue file,no
+PHR J0928-4936,true,142.17071,-49.61297,5313911079687293440,0.03,17.005,wN,wN,4,0.3499999940395355,known-issue file,no
+PHR J1001-6152,true,150.32821,-61.86775,5255947536784791936,0.14,16.765,PlanetaryNebula,PlanetaryNebula,1,0.81,ap_emission,no
+PHR J1416-5809,true,214.15700,-58.15894,5891918673080594176,0.05,16.242,PlanetaryNebula,PlanetaryNebula,1,0.82,ap_emission,no
+PHR J1641-5302,true,250.26825,-53.04019,5930814309267559552,0.07,16.516,PlanetaryNebula,PlanetaryNebula,1,0.74,ap_emission,yes
+PHR J1757-1711,true,269.27350,-17.18608,4144606022906904832,0.19,17.753,,TTauri,2,0.07,ap_emission,no spectrum looked at
+PHR J1921+0136,true,290.33707,1.60394,4264623145896445184,0.29,17.692,,TTauri,4,0.05,ap_emission,no spectrum looked at
+PHR1004-5946,true,151.17458,-59.78083,5256731110621038336,0.31,17.467,PlanetaryNebula,TTauri,3,0.05,ap_emission,yes
+PM 1-23,true,103.55600,-10.76064,3049278041153797760,0.08,13.881,PlanetaryNebula,PlanetaryNebula,2,0.78,ap_emission,no
+PN Al 2-O,true,267.93888,-32.05111,4043622756199128064,0.54,16.041,,HerbigStar,4,0.05,ap_emission,no
+RaMul 2,true,297.47375,18.67086,1821559921653783552,0.34,15.615,wC,wC,4,0.11999999731779099,known-issue file,no
+SB 34,true,268.03909,-39.53737,4036440466993936640,0.61,17.978,,TTauri,2,0.19,ap_emission,no
+SaWe 3,true,276.51533,-18.20958,4096221021593115264,0.04,16.506,TTauri,TTauri,1,0.0,ap_emission,no
+Tan 1,true,281.36708,-5.51731,4253538625585673344,0.66,17.937,,wC,4,0.25,ap_emission,no
+Th 4-9,true,269.00244,-19.49072,4119330243430068480,0.31,17.150,PlanetaryNebula,TTauri,3,0.14,ap_emission,yes
+Vd 1-1,true,250.63928,-38.90884,,0.27,15.397,PlanetaryNebula,,,,,no
+Vd 1-2,true,251.68808,-38.61614,,0.04,14.637,HerbigStar,,,,,no
+Vd 1-4,true,252.60551,-39.13858,,0.39,17.331,PlanetaryNebula,,,,,yes
+Vy 2-2,true,291.09259,9.89896,,0.14,12.801,PlanetaryNebula,,,,,yes
+WRAY 15-158,true,121.61808,-38.88998,,0.43,17.129,TTauri,,,,,yes
+WRAY 16-146,true,212.94263,-64.27340,5853602028546852352,0.30,15.019,PlanetaryNebula,TTauri,3,0.01,ap_emission,no
+H 2-32,likely,269.10132,-29.63511,4056324962986093184,0.49,15.141,HerbigStar,TTauri,2,0.0,ap_emission,no
+Hb 12,likely,351.56175,58.18181,,0.04,11.818,PlanetaryNebula,,,,,yes
+K 2-17,likely,257.39966,-52.21721,5924383368793138560,0.69,17.187,,TTauri,4,0.009999999776482582,known-issue file,yes
+K 5-35,likely,268.57830,-27.61000,4063498834054665600,0.68,15.872,PlanetaryNebula,PlanetaryNebula,2,0.75,ap_emission,yes
+KjPn 3,likely,304.31442,38.83996,2061352305127905280,0.13,17.562,,TTauri,3,0.2,ap_emission,yes
+M 2-37,likely,274.65977,-28.13293,,0.08,17.360,PlanetaryNebula,,,,,no spectrum looked at
+M 3-13,likely,265.40247,-22.21735,,0.54,16.884,TTauri,,,,,yes
+MPA J1413-6709,likely,213.49580,-67.15560,5847842172498245760,0.50,14.052,,TTauri,4,0.05,ap_emission,yes
+MPA J1611-4356,likely,242.80367,-43.93941,5991591150152485376,0.21,17.656,PlanetaryNebula,PlanetaryNebula,1,0.7900000214576721,known-issue file,no
+MPA J1655-3535,likely,253.84191,-35.58997,,0.11,16.394,PlanetaryNebula,,,,,no
+Mul 13,likely,278.13290,-4.76981,4257218175601609984,0.11,18.115,,TTauri,2,0.23,ap_emission,yes
+PM 1-130,likely,257.92054,-30.48035,6028777801634423808,0.38,14.698,HerbigStar,beStar,3,0.05,ap_emission,no
+PM 2-40,likely,289.46066,8.25232,4308012932750878720,0.07,15.574,PlanetaryNebula,TTauri,3,0.02,ap_emission,no
+WeSb 1,likely,15.22542,55.06667,423384961080344960,0.02,14.808,TTauri,TTauri,2,0.06,ap_emission,no
+Bode 1,possible,52.80000,43.90430,238540495056450048,0.31,12.565,,TTauri,0,0.0,ap_emission,no
+IPHAS J191701.33+155947.8,possible,289.25555,15.99661,4321039328043783040,0.15,17.288,,TTauri,4,0.01,ap_emission,no
+IPHAS J192717.94+081429.4,possible,291.82474,8.24150,4296182638654046592,0.15,17.501,,TTauri,3,0.03,ap_emission,no
+IRAS 19581+3320,possible,300.02875,33.48361,2034409361147890432,0.15,15.474,,HerbigStar,4,0.0,ap_emission,no
+K 3-15,possible,282.92310,9.91455,,0.05,15.930,PlanetaryNebula,,,,,no spectrum looked at
+K 3-18,possible,285.14511,-2.19934,4261880968243745152,0.43,17.001,PlanetaryNebula,TTauri,2,0.02,ap_emission,no
+K 5-37,possible,269.31500,-34.79290,4042264240781873792,0.54,16.872,PlanetaryNebula,TTauri,3,0.21,ap_emission,yes
+Kn 123,possible,256.85958,-29.06722,6029907137521434752,0.56,15.039,,TTauri,4,0.0,ap_emission,no
+MPA J1113-5515,possible,168.39583,-55.25806,5346942947303167488,0.20,16.764,PlanetaryNebula,TTauri,2,0.26,ap_emission,yes
+MPA J1720-4322,possible,260.00729,-43.37067,5953431194683280768,0.32,17.310,TTauri,TTauri,0,0.0,ap_emission,no
+MaCCo 2,possible,308.81675,36.19731,2056719860792120192,0.07,12.687,HerbigStar,beStar,4,0.01,ap_emission,no
+Mz 3,possible,244.30579,-51.98633,5934701559547878144,0.05,13.282,PlanetaryNebula,TTauri,3,0.07,ap_emission,yes
+PC 11,possible,249.42790,-55.70736,5928675582979093376,0.06,11.839,PlanetaryNebula,TTauri,3,0.1899999976158142,known-issue file,yes
+PHR J1752-3330,possible,268.12175,-33.50119,4043198031104721664,0.10,14.867,,beStar,1,0.09,ap_emission,no
+PN PM 1-254,possible,281.12201,-19.71250,4080250924463314944,0.71,17.402,PlanetaryNebula,PlanetaryNebula,3,0.53,ap_emission,no
+PPA J1717-3323,possible,259.34788,-33.39825,5979377397030664960,0.43,17.583,,TTauri,3,0.0,ap_emission,no
+PPA J1748-2427,possible,267.13443,-24.45279,4068444574714528256,0.68,17.342,,TTauri,1,0.1,ap_emission,no
+PPA1835-3324,possible,278.93100,-33.41220,6735044388453345408,0.97,17.767,,TTauri,3,0.21,ap_emission,no
+Pa 109,possible,278.46438,-24.04728,4077480361285234944,0.29,13.288,,beStar,1,0.02,ap_emission,no
+Pa 121,possible,283.51904,-9.02994,4203637225993816576,0.07,15.326,beStar,beStar,2,0.0,ap_emission,no
+SB 56,possible,273.88500,-32.63350,4045704990671786112,0.85,17.423,,TTauri,4,0.26,ap_emission,no
+SP J1746-3436,possible,266.70096,-34.60083,4041711392643900672,0.11,14.921,TTauri,TTauri,3,0.01,ap_emission,no
+Sand 3,possible,241.61860,-35.75353,6010805807350513920,0.30,13.917,PlanetaryNebula,PlanetaryNebula,0,0.88,ap_emission,no
+StWr 2-37,possible,272.64698,-48.42998,6706413247400610048,0.49,16.328,PlanetaryNebula,TTauri,3,0.3,ap_emission,yes
+Th 4-11,possible,270.03674,-17.67870,,0.48,14.861,PlanetaryNebula,,,,,yes

@@ -8,6 +8,7 @@ Work on planets around other stars with public data: which "planets" are somethi
 | [front-or-behind](front-or-behind/README.md) | 43 open TESS planet candidates where the dip is a star passing **behind**, not a planet in front. Shown with the speeds of Gaia's fourth release. Three of the hidden stars are white dwarfs; weighed, and their temperature measured |
 | [planet-clocks](planet-clocks/README.md) | Fresh timetables for 50 planets whose public ones have run off, with 10,305 crossings for 2027 |
 | [once-seen-planets](once-seen-planets/README.md) | The length of the year for 171 stars whose planet candidate had been seen crossing only once or twice, and what each one really is |
+| [gaia-nebula-labels](gaia-nebula-labels/README.md) | A warning for anyone looking for planetary nebulae in Gaia DR4: the release calls most catalogued ones young stars. Counts, a table and a workaround |
 
 None of this is a discovery of a new confirmed planet. Every page says who was first, what was tested, what failed and what is still open.
 
