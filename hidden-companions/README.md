@@ -42,7 +42,7 @@ My search did not know about that paper. It says:
 
 ![The two lights of V542 Cygni](v542_cyg.png)
 
-Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 18 to 30 times smaller, and none split into a steady and a changing light.
+Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 18 to 30 times smaller, and none split into a steady and a changing light. Made-up flickering companions put into ordinary stars at this distance came back at 121 instead of 120 thousandths, in the right direction within 3 degrees, with the real star steady within 3 to 4 percent. Below about 60 thousandths the method fails.
 
 Does the third star belong to the pair, or does it only stand behind it? It very likely belongs: by chance only about one star in 100,000 has a neighbour this bright this close (my own estimate from the number of stars there). The first and the second half of the data also give the same gap within 5 thousandths of an arcsecond, but the pair moves so slowly across the sky that this alone proves little. At the poorly known distance (parallax 0.8 ± 0.2 mas) the gap would be very roughly 160 times the Earth-Sun distance.
 
