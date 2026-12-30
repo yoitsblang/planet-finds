@@ -42,9 +42,9 @@ My search did not know about that paper. It says:
 
 ![The two lights of V542 Cygni](v542_cyg.png)
 
-Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 3 to 48 times smaller, and none split into a steady and a changing light.
+Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 6 to 48 times smaller, and none split into a steady and a changing light.
 
-Whether the third star belongs to the pair or only stands behind it is not proven. In five years the gap changed little, which fits a real triple. At the poorly known distance (parallax 0.8 ± 0.2 mas) the gap would be very roughly 170 times the Earth-Sun distance.
+Whether the third star belongs to the pair or only stands behind it is not proven. The first and the second half of the data give gaps that differ by 20 ± 8 thousandths of an arcsecond, so a slow drift past each other is not excluded. At the poorly known distance (parallax 0.8 ± 0.2 mas) the gap would be very roughly 170 times the Earth-Sun distance.
 
 ## How it was tested
 - **Chance.** 444 stars went through the same search twice, the second time with mixed-up scan directions. Real: 11 hits. Mixed up: none.
