@@ -37,14 +37,16 @@ V542 Cygni (Gaia DR4 2235768113813831936) is an erupting pair with a period of 4
 
 My search did not know about that paper. It says:
 - **The dot moves** by about 0.1 arcseconds between eruption and rest, always along one line. So there is a second, steady light to the north-west.
-- **The strips of light are wider along that line.** This is a separate test: it uses only the shape of the image, not where it is. Two points fit far better than one (misfit 2.1 against 4.9 per measurement, 67 quiet visits). The gap is **0.130 ± 0.001 arcseconds** (the true error, with faults of the blur model, may be ten times that), position angle 293 degrees from the pair to the third star. The moving dot alone gives 296 degrees.
-- **The two lights can be measured one by one.** One stays at magnitude 17.3, within 6 percent. The other flickers between 17.6 and 18.9 even in its quiet years. That is what a normal star next to an erupting pair should do.
+- **The strips of light are wider along that line.** This is a separate test: it uses only the shape of the image, not where it is. Two points fit perfectly, one does not (misfit 0.97 against 2.21 per measurement, 67 quiet visits). The gap is **0.121 arcseconds** (random error below 0.001; faults of the blur model may be ten times that), position angle 295 degrees from the pair to the third star. The moving dot alone gives 296 degrees.
+- **The two lights can be measured one by one.** One stays at magnitude 17.4, within 3 percent. The other flickers between 18.0 and 18.9 even in its quiet years. That is what a normal star next to an erupting pair should do.
 
 ![The two lights of V542 Cygni](v542_cyg.png)
 
-Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 6 to 48 times smaller, and none split into a steady and a changing light.
+Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 18 to 30 times smaller, and none split into a steady and a changing light.
 
-Whether the third star belongs to the pair or only stands behind it is not proven. The first and the second half of the data give gaps that differ by 20 ± 8 thousandths of an arcsecond, so a slow drift past each other is not excluded. At the poorly known distance (parallax 0.8 ± 0.2 mas) the gap would be very roughly 170 times the Earth-Sun distance.
+Does the third star belong to the pair, or does it only stand behind it? It very likely belongs: by chance only about one star in 100,000 has a neighbour this bright this close (my own estimate from the number of stars there). The first and the second half of the data also give the same gap within 5 thousandths of an arcsecond, but the pair moves so slowly across the sky that this alone proves little. At the poorly known distance (parallax 0.8 ± 0.2 mas) the gap would be very roughly 160 times the Earth-Sun distance.
+
+*(This section was improved an hour after it first went up: the sky background is now fitted too. The first version had the gap at 0.130.)*
 
 ## How it was tested
 - **Chance.** 444 stars went through the same search twice, the second time with mixed-up scan directions. Real: 11 hits. Mixed up: none.
