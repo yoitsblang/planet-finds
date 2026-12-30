@@ -1,0 +1,49 @@
+# Two hidden companions, given away by a moving dot
+
+When two stars are so close that they look like one dot, and only one of them changes its brightness, the dot shifts a little towards the brighter one. The Gaia satellite measures places so finely that this can be seen. Two finds:
+
+![The dot moves as the star fades](gaps.png)
+
+| | **Tol 26** | **V2690 Cygni** |
+|---|---|---|
+| What it was known as | a small planetary nebula (PN G298.0+34.8) with a white dwarf of about 85,000 degrees in the middle | listed as a dwarf nova, a pair of stars that erupts again and again |
+| Gaia DR4 number | 3472245625888705664 | 2071989534691997184 |
+| Gap between the two lights in the sky, at least | 4.1 ± 0.3 thousandths of an arcsecond (mas) | 3.6 ± 0.2 mas |
+| That is, at the measured distance | about 5.6 times the distance from the Earth to the Sun | about 2 times |
+| Direction, from the changing light to the steady one | position angle 81 degrees (east) | 353 degrees (north) |
+| Change of the gap per year | 0.8 ± 0.2 mas | 1.2 ± 0.1 mas |
+| Misfit for one star / fixed gap / moving gap | 1,055 / 129 / 89 (81 visits) | 1,667 / 485 / 119 (92 visits) |
+| Parallax from the same fit | 0.73 ± 0.05 mas | 1.81 ± 0.03 mas |
+
+Measured places along the gap: [gaps.csv](gaps.csv).
+
+## Tol 26: a hot dead star and a companion behind dust
+A [study of 2018](https://arxiv.org/abs/1807.11707) found the very hot white dwarf and wrote that it remained to be investigated whether it has a low-luminosity companion. An earlier Hubble programme had noted that the visible light looks like a K dwarf and that there is warm dust.
+
+What Gaia adds:
+- **Two lights, not one.** The light that comes and goes is orange. When it fades by more than two magnitudes, the dot turns blue and stops at a floor of about magnitude 17. The blue floor is about as bright as the white dwarf should be, judged by its ultraviolet light (GALEX: 15.5 in the far, 16.1 in the near ultraviolet).
+- **They stand apart**, and the gap changes slowly. In 1,000 tries with mixed-up dates it never changed as clearly by chance. That is what a wide orbit of many years would look like. It is not yet an orbit.
+- **The fading has no clock.** 573 measurements of the ZTF telescope from 2018 to 2025 show the same irregular fading down to the same floor. Dust drifting in front of the companion would do that.
+
+So Tol 26 seems to be a sister of EGB 6, the best known nebula of this kind, whose companion Hubble could split. Here the gap is about forty times smaller. I also measured Hubble's own pictures of Tol 26 (2014): they have no other stars to line up on and cannot show so small a gap either way.
+
+## V2690 Cygni: a third star
+The erupting star is itself a close pair (period 0.49 days in the variable star index). In quiet times the dot sits north of where it sits in eruptions, always along the same line. So there seems to be a **third star**, at least twice the Earth-Sun distance away. Bright times came both before and after three quiet years, so a slow drift of the whole system cannot imitate the shift. What kind of star the third one is, the colours do not tell.
+
+Known triples with an erupting pair are mostly wide ones, seen as two dots. I found no earlier report of a third star here.
+
+## How it was tested
+- **Chance.** 346 stars went through the same search twice, the second time with mixed-up scan directions. Real: 10 hits. Mixed up: none.
+- **Planted shifts.** Shifts of 1 mas put into 126 other stars were found again in 88 percent of them, with an error of about 0.1 mas.
+- **Known cases.** For about 10 of 12 stars on Gaia's official list of such movers, the program gave the official shift. Neither star here is on that list.
+- **The camera's own errors.** A shift that depends on brightness or colour in the camera would point along the scan every time, not along one line in the sky. That was fitted at the same time.
+- **Other hits, not claimed:** known neighbours, a nova with a [growing cloud](https://github.com/yoitsblang/missed-explosions/tree/main/nova_debris), the dusty star J1108-4952 (see [steady-glow](../steady-glow/README.md)), and cases that did not hold up.
+
+## What this does not show
+- **The gaps are lower limits.** If the steady star gives only part of the light at the faintest moment, the true gap is larger.
+- **In Tol 26 the steady light is not only the white dwarf.** The small nebula shines too, and light scattered by dust may play a part.
+- **No orbits and no masses.** The five years cover only a piece of the path.
+- **Not checked by a second instrument.** An interferometer or a very sharp ultraviolet and red picture would do it.
+- I could not search SIMBAD with a program. If you know an earlier report, please open an issue.
+
+*Data: ESA/Gaia/DPAC (Gaia DR4), ZTF through the SNAD service, GALEX and Hubble (programme 13469) through MAST, VSX. 30 December 2026.*

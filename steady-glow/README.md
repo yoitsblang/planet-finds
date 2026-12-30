@@ -66,6 +66,24 @@ J1838+0818 gets brighter about every 230 days. The clock here was set with the Z
 - I could not search SIMBAD or the AAVSO's star index with a program. A search of the web, NED and my collection of papers found no study of any of them. That is a weak check. If you know one, please open an issue.
 - 1,039 labelled variable stars had no older spectrum and are not searched yet.
 
+## Update, 30 December 2026: a key from a known star
+The nebula [Tol 26](../hidden-companions/README.md) does the same things: it fades without a clock, has warm dust, and has a second, steady light a few thousandths of an arcsecond away. There the steady light is known: a white dwarf of 85,000 degrees with a tiny nebula. So the same measurements were made for the five stars here.
+
+| Star | Colour when brightest | Colour when faintest | Reading |
+|---|---|---|---|
+| Tol 26 (known) | 0.97 ± 0.01 | **0.27 ± 0.03** | turns blue: the hot star is left |
+| J1108-4952 | 1.12 ± 0.03 | **0.83 ± 0.04** | turns bluer, as Tol 26 does |
+| J0649-2208 | 1.02 ± 0.01 | 0.99 ± 0.02 | no change |
+| J0512+1641 | 1.19 ± 0.01 | 1.29 ± 0.02 | redder |
+| J1405-6438 | 1.18 ± 0.01 | 1.43 ± 0.01 | redder |
+| J1838+0818 | 1.16 ± 0.01 | 1.28 ± 0.01 | redder |
+
+(Gaia BP-RP, smaller is bluer. Brightest and faintest fifth of the visits.)
+
+- **J1108-4952 is the best candidate for a second Tol 26.** But young stars behind dust can also turn blue when they fade, because dust scatters blue light. Colour alone does not decide it.
+- **J0512+1641 is a source in the far ultraviolet** (GALEX, magnitude 18.7 and 18.5 in two entries within 2.2 arcseconds). Something hot seems to be there. A cool star of this brightness would normally be far too faint in that light.
+- A spectrum remains the way to settle all five.
+
 ## A known star that may be alike
 [WeSb 1](https://arxiv.org/abs/2410.03589) is the middle star of a planetary nebula. It fades without a pattern, has dust, and has a dense core of glowing gas. I predicted that Gaia would show its oxygen line as steady too. My own test missed it (1.4 sigma), but that test turned out to be too weak for a star this bright. The second check, with a better method, gets 4.0 sigma. So: consistent, not confirmed.
 
