@@ -1,6 +1,6 @@
-# Two hidden companions, given away by a moving dot
+# Three hidden companions, given away by a moving dot
 
-When two stars are so close that they look like one dot, and only one of them changes its brightness, the dot shifts a little towards the brighter one. The Gaia satellite measures places so finely that this can be seen. Two finds:
+When two stars are so close that they look like one dot, and only one of them changes its brightness, the dot shifts a little towards the brighter one. The Gaia satellite measures places so finely that this can be seen. The first two finds are below, the third and clearest one, [V542 Cygni](#v542-cygni-a-suspected-third-star-now-seen), further down.
 
 ![The dot moves as the star fades](gaps.png)
 
@@ -32,10 +32,24 @@ The erupting star is itself a close pair (period 0.49 days in the variable star 
 
 Known triples with an erupting pair are mostly wide ones, seen as two dots. I found no earlier report of a third star here.
 
+## V542 Cygni: a suspected third star, now seen
+V542 Cygni (Gaia DR4 2235768113813831936) is an erupting pair with a period of 4.4 hours. In 2010 [Thorstensen, Peters and Skinner](https://arxiv.org/abs/1009.1265) saw the light of a cool star in its spectrum that does not move with the pair. They concluded that this seems to be a triple system. In their pictures, with a blur of about 1 arcsecond, the third star could not be seen apart. I found no later picture that splits them.
+
+My search did not know about that paper. It says:
+- **The dot moves** by about 0.1 arcseconds between eruption and rest, always along one line. So there is a second, steady light to the north-west.
+- **The strips of light are wider along that line.** This is a separate test: it uses only the shape of the image, not where it is. Two points fit far better than one (misfit 2.1 against 4.9 per measurement, 67 quiet visits). The gap is **0.130 ± 0.001 arcseconds** (the true error, with faults of the blur model, may be ten times that), position angle 293 degrees from the pair to the third star. The moving dot alone gives 296 degrees.
+- **The two lights can be measured one by one.** One stays at magnitude 17.3, within 6 percent. The other flickers between 17.6 and 18.9 even in its quiet years. That is what a normal star next to an erupting pair should do.
+
+![The two lights of V542 Cygni](v542_cyg.png)
+
+Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 3 to 48 times smaller, and none split into a steady and a changing light.
+
+Whether the third star belongs to the pair or only stands behind it is not proven. In five years the gap changed little, which fits a real triple. At the poorly known distance (parallax 0.8 ± 0.2 mas) the gap would be very roughly 170 times the Earth-Sun distance.
+
 ## How it was tested
-- **Chance.** 346 stars went through the same search twice, the second time with mixed-up scan directions. Real: 10 hits. Mixed up: none.
+- **Chance.** 444 stars went through the same search twice, the second time with mixed-up scan directions. Real: 11 hits. Mixed up: none.
 - **Planted shifts.** Shifts of 1 mas put into 126 other stars were found again in 88 percent of them, with an error of about 0.1 mas.
-- **Known cases.** For about 10 of 12 stars on Gaia's official list of such movers, the program gave the official shift. Neither star here is on that list.
+- **Known cases.** For about 10 of 12 stars on Gaia's official list of such movers, the program gave the official shift. None of the three stars here is on that list.
 - **The camera's own errors.** A shift that depends on brightness or colour in the camera would point along the scan every time, not along one line in the sky. That was fitted at the same time.
 - **Other hits, not claimed:** known neighbours, a nova with a [growing cloud](https://github.com/yoitsblang/missed-explosions/tree/main/nova_debris), the dusty star J1108-4952 (see [steady-glow](../steady-glow/README.md)), and cases that did not hold up.
 
@@ -43,7 +57,7 @@ Known triples with an erupting pair are mostly wide ones, seen as two dots. I fo
 - **The gaps are lower limits.** If the steady star gives only part of the light at the faintest moment, the true gap is larger.
 - **In Tol 26 the steady light is not only the white dwarf.** The small nebula shines too, and light scattered by dust may play a part.
 - **No orbits and no masses.** The five years cover only a piece of the path.
-- **Not checked by a second instrument.** An interferometer or a very sharp ultraviolet and red picture would do it.
+- **Not checked by a second instrument.** For Tol 26 and V2690 Cygni that takes an interferometer. V542 Cygni is easy: Hubble or a large telescope with adaptive optics should split it in one picture.
 - I could not search SIMBAD with a program. If you know an earlier report, please open an issue.
 
 *Data: ESA/Gaia/DPAC (Gaia DR4), ZTF through the SNAD service, GALEX and Hubble (programme 13469) through MAST, VSX. 30 December 2026.*
