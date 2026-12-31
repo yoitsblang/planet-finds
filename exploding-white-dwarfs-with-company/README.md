@@ -118,7 +118,16 @@ I ran the same program on 111 white dwarfs with a small star in a tight orbit: 7
 - A test of another kind agrees. When the pair dims in an eclipse, Gaia's dot moves toward the light that stays. That motion puts the dot 28 ± 6 thousandths of an arcsecond away from the pair, toward 79°. A third star with a third of the light at this gap should pull it by about 23. So the third star is on the 64° side, not at 244°.
 - Not perfect: my own older program gets the same gap (0.070") but no clear direction.
 
-**How much could I have missed?** I put artificial third stars into the data. In the first 46 pairs, one with 5 % of the light is found 15 times at 0.06" and 43 times at 0.10". One with 10 % is found 42 times at 0.06" and every time from 0.10" on. So a third star with a tenth of the light between 0.06" and 0.15" would hardly have been missed.
+**How much could I have missed?** I put artificial third stars into the data of the 109 pairs that have none. This many were found:
+
+| Share of the light | at 0.06" | at 0.10" | at 0.15" |
+|---|---|---|---|
+| 5 % | 16 of 109 | 59 | 76 |
+| 10 % | 55 of 109 | 89 | 101 |
+| 20 % | 82 of 109 | 108 | 109 |
+| 40 % | 101 of 109 | 109 | 109 |
+
+So a third star with a fifth of the light from 0.10" on would hardly have been missed. Fainter or closer ones could be, mostly beside the faint pairs. (Corrected on 31 December: an earlier version gave the numbers of the first 46 pairs only. Those are the brighter ones, and they made the search look better than it is.)
 
 ## Files
 
