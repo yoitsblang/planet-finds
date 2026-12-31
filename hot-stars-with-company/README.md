@@ -1,12 +1,12 @@
-# Hot stars with company: four close pairs around stars that may have been stripped
+# Hot stars with company: eleven close pairs around stars that may have been stripped
 
-**Status, 31 December 2026: candidates, but strong ones. One of the four is a known hot subdwarf, and its partner has now been seen to travel with it. The other three are called hot from their colours. No telescope has taken a picture of the pairs yet, and nobody outside has checked them. An independent check has been asked for.**
+**Status, 31 December 2026: eleven pairs, all seen by two separate programs in the same Gaia data. In six of them the second star has been seen to travel along. One of the eleven is a known hot subdwarf, the others are called hot from their ultraviolet light or colours. No telescope has taken a picture of the pairs yet.**
 
 ## In short
 
 Some small, very hot stars (hot subdwarfs) are what is left when a red giant loses its skin. The usual explanation is a partner close enough to pull it off. So a hot star whose visible partner is far away is worth knowing about: that partner cannot have done it alone. Either there is a third star, very close in and unseen, or two stars merged, or something else happened.
 
-In Gaia's fourth release I found four hot stars that are really two lights, only 0.11 to 0.14 arcseconds apart. Gaia's catalogue has each as one star, and its own software saw a second peak in none of the passes (`ipd_frac_multi_peak` = 0).
+In Gaia's fourth release I found eleven hot stars that are really two lights, only 0.09 to 0.14 arcseconds apart. The first four are described in detail here; the other seven are in the [table further down](#checked-with-someone-elses-program). Of the four: Gaia's catalogue has each as one star, and its own software saw a second peak in none of the passes (`ipd_frac_multi_peak` = 0).
 
 | Star | Gaia DR4 number | Brightness (G) | Gap | Line of the pair | What Gaia's own flag says |
 |---|---|---|---|---|---|
@@ -27,6 +27,44 @@ The line is given from 0 to 180 degrees, north through east. Which end the cool 
 - **The colours.** With the dust the map shows, no single star fits the measured light. A hot star plus a cool one does: misfit 41 against 6, 117 against 8, 119 against 7 and 32 against 4.
 - **Chance neighbours.** Counting the stars around them (within 3 arcminutes, down to 2.5 magnitudes fainter), an unrelated star this close is expected once in about 240,000 cases (J1539+0933), 7,800 (J2002+4959), 39,000 (J1901+5141) and 74,000 (J0952-1733).
 
+## Checked with someone else's program
+
+*Added 31 December 2026.* Thomas Marquart, whose study of brighter pairs is credited below, has put his [program](https://github.com/ivh/gaia-binaries) online. It was written without mine and works differently: it uses a measured model of how Gaia blurs a star, while mine compares stars with each other. I ran it unchanged on 31 stars from my list: ten pairs, one weak case I had left open, and 20 where I had found nothing. I wrote down first what would count: two stars must fit better than one by a gain of more than 5 per window, with the gap within 0.02" and the line within 15° of mine. For comparison: in his [own tests](https://github.com/ivh/gaia-binaries/blob/v2/docs/faint_extension.md) the gain of ordinary single stars was typically 0.07, and below 0.27 for nine in ten.
+
+**All ten pairs agree, and the weak case came out too.** That makes eleven. The gains run from 76 to 1,058. The gaps match within 0.007" and the lines within 6.1°.
+
+![How much better two stars fit than one](outside.png)
+
+| Star | Gaia DR4 number | G | Mine: gap, line | His program: gap, line | Gain | Does the second star travel along? |
+|---|---|---|---|---|---|---|
+| J1539+0933 | 1164883851816155904 | 14.8 | 0.111", 89° | 0.108", 88° | 1007 | **yes** (known hot subdwarf) |
+| J2002+4959 | 2087813495561962880 | 16.4 | 0.139", 177° | 0.134", 177° | 233 | open, but close to yes |
+| J1901+5141 | 2134017486716016384 | 15.5 | 0.132", 23° | 0.128", 28° | 656 | can't tell (cool star spins in 2.78 days) |
+| J0952-1733 | 5684167394081188736 | 16.2 | 0.107", 118° | 0.102", 117° | 388 | open, leans to yes |
+| J1359-3054 | 6173348947732101504 | 16.7 | 0.087", 174° | 0.085", 174° | 419 | **yes** |
+| J1420-7331 | 5796534080836829952 | 15.7 | 0.134", 127° | 0.133", 127° | 1058 | **yes** |
+| J1646-6323 | 5817868970113542656 | 16.4 | 0.130", 113° | 0.132", 110° | 138 | **yes** |
+| J2115+3614 | 1867801188785803904 | 15.7 | 0.098", 79° | 0.094", 78° | 522 | can't tell |
+| J1649-2417 | 6046906274474051456 | 16.3 | 0.130", 160° | 0.129", 159° | 572 | can't tell; behind dust, colours unsure |
+| J2229+2643 | 1880782332291949056 | 16.6 | 0.091", 45° | 0.084", 42° | 134 | **yes**; faint for a stripped star, maybe a hot white dwarf |
+| J1634+2144 | 1297916546800376320 | 16.8 | 0.110", 140° | 0.105", 146° | 76 | **yes** |
+
+Seven of the eleven were not on this page before. I had planned to show new pairs only when nearly all hot stars on my list are tested. But I had also decided that every answer of this check gets published, so here they are. How common such pairs are is still open, and I give no number for it yet.
+
+**The stars where I had found nothing** taught me two things:
+- **My search misses faint companions.** Nine of the ten clean ones get a gain of practically zero. One gets 14: J2050+1158 (Gaia DR4 1757894865458952960), with a second light of only 3 % at 0.101" and 42°. It was found by his program and not by mine. With made-up companions that faint, my search sees only 1 in 50.
+- **Some of my "hot" stars are not hot.** Ten of the 20 only looked hot, because light from a brighter star next to them had leaked into Gaia's colour measurement. Six of these get more than 5, from that neighbour's light or from a wider companion. They are in the table file and mean nothing for this page. I then checked all 8,053 stars on my list: 755 are of this kind, and they are out now. All eleven pairs pass that check.
+
+One star is missing: at magnitude 13.02 it gets another kind of image from Gaia, which this program does not read. So there are 30 answers, not 31. All of them are in [outside_check.csv](outside_check.csv).
+
+Both programs read the same Gaia data. So a mistake in my program is now very unlikely, but a fault in the data themselves is not ruled out. A picture from another telescope would still be the best proof.
+
+## Do the two stars travel together?
+
+His program also measures how the second star moves against the first. A star that only happens to stand far behind would be left behind while the hot star moves on. I fixed the rule first (errors taken four times larger than printed, and 1 thousandth of an arcsecond a year of doubt in the catalogue's motion). Then I tested it on 14 single hot stars with made-up companions: of 14 real partners it called 11 right and left 3 open, of 14 strangers it called 13 right and left 1 open. It got none wrong.
+
+**Six of the eleven travel along**: J1539+0933, J1359-3054, J1420-7331, J1646-6323, J2229+2643 and J1634+2144. In J1646-6323 the hot star moves 11.0 thousandths of an arcsecond a year, the second one differs from that by only 1.1 ± 0.7. My own, coarser test had leaned to a stranger there. It was wrong. The other five move too slowly to say. None is called a stranger. The numbers are in [motion.csv](motion.csv).
+
 ## J1539+0933: the two stars travel together
 
 *Added 31 December 2026, 2:49 AM Eastern.* This is the best single proof on this page. J1539+0933 moves across the sky by 7.1 thousandths of an arcsecond a year. A star that only happens to stand behind it would be left behind, and between 2015 and 2019 the gap would have changed by about 29. It changed by 1.
@@ -35,8 +73,8 @@ The line is given from 0 to 180 degrees, north through east. Which end the cool 
 
 - **The numbers.** Left free, the second star moves against the first by 0.3 ± 0.3 (east) and -0.7 ± 0.4 (north) thousandths of an arcsecond a year. That is zero within the errors, or a very slow drift as wide pairs have.
 - **Could a stranger happen to move the same way?** Of 906 stars within half a degree (down to 2.5 magnitudes fainter), 13 move like J1539+0933 to within 1.5 thousandths of an arcsecond a year. That is about 1 in 70, on top of the 1 in 240,000 for being in the same place.
-- **I tested the test.** I planted false second stars in hot stars that have none, some standing still behind, some travelling along. My first rule got one of ten strangers wrong, so I made it stricter and tried again on 24 fresh stars. No stranger passed as a partner and no partner as a stranger. A little more than half came out as "can't tell", which is what the test should say when it can't.
-- **The other three can't be settled this way yet.** They move by only 2 to 5 thousandths of an arcsecond a year, too little for these data. Their answer is "can't tell", not "no".
+- **I tested the test.** I planted false second stars in hot stars that have none, some standing still behind, some travelling along. My first rule got one of ten strangers wrong, so I made it stricter and tried again on 24 fresh stars. No stranger passed as a partner and no partner as a stranger. A little more than half came out as "can't tell", which is what the test should say when it can't. (Later I found that 6 of the 24 were ordinary stars lit by a brighter neighbour. On the other 18 the result is the same.)
+- **The other three can't be settled this way.** They move by only 2 to 5 thousandths of an arcsecond a year. Their answer is "can't tell", not "no". With the better model above it is the same, though two of them lean to yes.
 
 ## How far apart are they really?
 
