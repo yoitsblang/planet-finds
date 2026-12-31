@@ -6,7 +6,7 @@
 
 Some small, very hot stars (hot subdwarfs) are what is left when a red giant loses its skin. The usual explanation is a partner close enough to pull it off. So a hot star whose visible partner is far away is worth knowing about: that partner cannot have done it alone. Either there is a third star, very close in and unseen, or two stars merged, or something else happened.
 
-In Gaia's fourth release I found three hot stars that are really two lights, only 0.11 to 0.14 arcseconds apart. That is far closer than Gaia's catalogue lists them: it has each as one star.
+In Gaia's fourth release I found three hot stars that are really two lights, only 0.11 to 0.14 arcseconds apart. Gaia's catalogue has each as one star, and its own software saw a second peak in none of the passes (`ipd_frac_multi_peak` = 0).
 
 | Star | Gaia DR4 number | Brightness (G) | Gap | Line of the pair | What Gaia's own flag says |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@ A cool star's temperature says roughly how bright it is, so its distance can be 
 - For the hot star I get a true brightness near 6 (absolute G), which is faint for a hot subdwarf. My temperatures are rough, and Gaia's distances suffer when a star is a hidden pair.
 - For J0952-1733 a second direction fits nearly as well. Gaia's flag is what favours 115°.
 - I don't give the brightness of the second light from the strips, because in tests with known pairs my program makes it too faint.
-- I looked in ZTF for the small brightness swings a third star close in could cause. J0952-1733 shows none above about 0.005 magnitudes. The other two are not done yet.
+- I looked in ZTF for the small brightness swings a third star close in could cause. J2002+4959 (2,008 measurements) shows none above about 0.003 magnitudes, J0952-1733 (463) none above about 0.005. A close partner in an unlucky position would not show, so this rules out little. J1901+5141 is not done yet.
 
 ## Who was first
 
