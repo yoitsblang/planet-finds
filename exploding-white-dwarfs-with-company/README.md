@@ -1,11 +1,13 @@
 # Exploding white dwarfs with company
 
-**Status, 31 December 2026: eight exploding white dwarfs with a close neighbour star, seen in Gaia's fourth release (DR4). Six of the neighbours clearly travel along with the exploding pair, which makes them triple stars. One more (MGAB-V980) is probably a triple, and for one the question is open. A ninth system, a quiet white dwarf pair that eclipses, turned out to be a triple as well.** Nothing here has been checked with a picture from another telescope yet.
+**Status, 31 December 2026: eleven exploding white dwarfs with a close neighbour star, seen in Gaia's fourth release (DR4). Nine of the neighbours travel along with the exploding pair, which makes them triple stars. One more (MGAB-V980) is probably a triple, and for one the question is open. A twelfth system, a quiet white dwarf pair that eclipses, turned out to be a triple as well.** Nothing here has been checked with a picture from another telescope yet.
 
 ## In short
 
 In a dwarf nova a white dwarf pulls gas from a small star that circles it every few hours. Every few weeks or months the gas lights up. Theory says that many of these pairs should have grown up as triples, because a third star can push the inner two together. The [published list](https://arxiv.org/abs/2501.14025) of such third stars (49 systems, made with DR3) starts at about 150 times the distance from Earth to the Sun, while its authors expect third stars down to about 10 times. DR4 shows closer pairs, so I looked there.
 
+- **V345 Pavonis**: the third star that was suspected from its spectrum in 1992 is now seen, 0.13 arcseconds away.
+- **VZ Sextantis** and **RX J0127.8+3808** each have a third star inside the same dot of light, 0.12 and 0.17 arcseconds away. I found no earlier report of either.
 - **MGAB-V980** has a red dwarf only 0.08 arcseconds away that probably belongs to it. Gaia lists the two as one star.
 - **TCP J20560448+3052287** has a neighbour at 0.20 arcseconds that hides it. When the dwarf nova is quiet, nine tenths of the light in Gaia's dot come from the neighbour. The dwarf nova itself is then near magnitude 21.3, not 18.7.
 - **CG Draconis**: the orange star in its spectrum, which never fitted its orbit, is a separate star 0.22 arcseconds away.
@@ -36,6 +38,42 @@ Two known dwarf novae passed clearly, a third (V792 Cyg, below) only at the limi
 **TCP J20560448+3052287.** What the catalogues list for this star between outbursts (brightness, colour, distance) is mostly the neighbour's. The true outburst is at least 4 magnitudes, not 2. A chance neighbour can't be ruled out here. Over all 1,556 stars I expect about two unrelated stars this close, so closeness alone proves nothing.
 
 **V792 Cygni** has a faint light at about 0.21" (G 20.3, 2 to 3 %). It is at the limit of what the program can measure, and its place seems to drift. I make no claim about it.
+
+## Second search: 202 well-known ones
+
+The first search only used stars with a good distance. But a hidden neighbour spoils exactly that number. So I took the [Ritter & Kolb](https://heasarc.gsfc.nasa.gov/w3browse/all/rittercv.html) and [Downes et al.](https://heasarc.gsfc.nasa.gov/w3browse/all/cvcat.html) catalogues and picked every star whose image looks stretched or double in Gaia's columns, whatever its distance. That gave 202 new ones. 136 have enough complete light strips to test. The rules were the same as before and fixed beforehand.
+
+![Three more dots with a steady star inside](split2.png)
+
+| | V345 Pavonis | VZ Sextantis | RX J0127.8+3808 |
+|---|---|---|---|
+| Kind | novalike, eclipses every 4.75 hours | dwarf nova with a [magnetic](https://arxiv.org/abs/2012.14134) white dwarf, 3.6 hours | dwarf nova |
+| Gaia DR4 number | 6446553054383419904 | 3848210123629587072 | 323282879862087680 |
+| Gap | 0.130" ± 0.002" | 0.124" ± 0.002" | 0.173" ± 0.002" |
+| Direction from the exploding pair to the steady star | 347° | 162° | 104° |
+| Steady star | G 14.40 to 14.48 in six groups | G 17.49 to 17.59 in four groups | G 19.90 to 19.97 in five groups |
+| Exploding pair | G 13.7 to 14.8 | G 16.3 to 17.5 | G 17.3 to 17.8 |
+| Both halves of the visits | 0.129" and 0.130" | 0.122" and 0.124" | 0.173" and 0.173" |
+| Would a star standing still in the background fit? | no, 23 errors off | no, 19 errors off | no, 8 errors off |
+| Drift seen, thousandths of an arcsecond a year | 0.6 ± 0.1 and -0.3 ± 0.1 | 2.0 ± 0.7 and 0.8 ± 0.6 | -0.7 ± 1.1 and 1.2 ± 1.5 |
+| Chance of an unrelated star this close | 1 in 500,000 | 1 in 300,000 | 1 in 20,000 |
+| Projected distance, Earth-Sun = 1 | about 80 | about 75 | about 60 |
+
+**V345 Pavonis** (EC 19314-5915). [Buckley et al. (1992)](https://ui.adsabs.harvard.edu/abs/1992MNRAS.258..285B/abstract) saw the lines of a G8 star in its spectrum, which gave about 23 % of the blue light, and called it a probable third star at about 600 parsecs. Here it is as a star of its own. At 600 parsecs it has absolute magnitude 5.6 in G, as a G8 dwarf should. The proof is the eclipse: when the white dwarf is covered, the steady star becomes the brighter one of the two, and the direction in the fit flips by 180°. The slow drift is within what an orbit that wide allows.
+
+**VZ Sextantis** (RX J0944.5+0357). The steady star is red. [Thorstensen, Peters and Skinner (2010)](https://arxiv.org/abs/1009.1265) found a red dwarf (about M1) in the spectrum that moves back and forth with the orbit, so there is a red donor as well. They measured only 42 ± 10 km/s for it, against 85 for the gas, although the lighter star should be the faster one. A second red star that rests in the same light would pull that number down. That's my explanation, not a measurement. If it is right, the donor is fainter than thought and the system farther away than their 600 parsecs. The drift of about 2 thousandths of an arcsecond a year is about what an orbit of this size would show. In the brightest visits the two stars blend too much to be split, so they are left out.
+
+**RX J0127.8+3808** (1RXS J012750.5+380830). A faint star, 2.3 magnitudes below the dwarf nova. At Gaia's 350 parsecs it is a small red dwarf (absolute magnitude about 12). That distance comes from the merged dot and may be off.
+
+**How many strangers should turn up?** Among the 136 stars I expect about 3 unrelated neighbours between 0.04" and 0.25", almost all of them toward the crowded middle of the Milky Way. 27 of the 136 lie in quiet fields. There I expect 0.003 strangers in total, and that is where the three above, U Leonis (below) and V542 Cygni were found. V542 Cygni was [found before](../hidden-companions/README.md), and the program found it again without being told. These numbers don't say how common such triples are, because I had picked stars that already looked stretched.
+
+**Neighbours in crowded fields, open.** V972 Ophiuchi (nova of 1957, 0.133", G 18.3), V4643 Sagittarii (also a nova, 0.118", G 17.7) and V905 Cygni (0.183", G 20.3) have a real second star, but there it may well be a stranger. The other passes of this search lie in the thickest star fields or fail the test by brightness, and I claim nothing about them. The red star that was proposed as the nova of 1678 (V529 Orionis) is itself two stars, about 0.10" apart. [Others](https://arxiv.org/abs/astro-ph/0411198) already doubt that it is the nova.
+
+### U Leonis is two stars
+
+U Leonis may be the "nova of 1855". Today there is a star of type F at the place, and its light goes up and down every 3.2 hours. In DR4 it is two stars, 0.143" apart on a line of 293°, nearly equal (G 17.9 and 18.1). They travel together: a star standing still is 10 errors off, and only 2 % of random pairs in this field would look as steady. An unrelated star this close is expected once in 160,000 cases.
+
+Which one swings? When one star of a merged pair brightens, the dot moves a tiny bit toward it. I took the rhythm from ZTF (0.133484 days) and looked at the places Gaia measured. The dot moves with the brighter star. The fainter one is ruled out by 9.6 errors. The brighter one fits within 2.7, though the dot moves almost twice as far as I expected, so something in the numbers is not perfect yet. Whether either star had anything to do with the light of 1855 stays open.
 
 ## Two dots in DR4
 
@@ -70,13 +108,14 @@ Among the 14 closest pairs that I found in Gaia's list of cataclysmic variables,
 
 I ran the same program on 111 white dwarfs with a small star in a tight orbit: 72 observed by DESI and the 39 eclipsing ones that [Shariat and El-Badry](https://arxiv.org/abs/2601.00439) published in 2026. Two have a third star at 0.04" to 0.25". One is [J2229+2643](../hot-stars-with-company/README.md#j22292643-three-stars-not-two), which I had described before. The other is new:
 
-**J1424-0726** (Gaia DR4 3639624796381535488, G 17.4, 141 parsecs) eclipses every 13.7 hours. The eclipses were found by Shariat and El-Badry. The third star is 0.068" away, about 10 Earth-Sun distances, on a line of 64° (or 244°), and gives about a third of the light.
+**J1424-0726** (Gaia DR4 3639624796381535488, G 17.4, 141 parsecs) eclipses every 13.7 hours. The eclipses were found by Shariat and El-Badry. The third star is 0.068" away, about 10 Earth-Sun distances, at 64°, and gives about a third of the light.
 
 - Both halves of the visits agree (0.068" and 0.069", 243° and 245°), and so do two and three slices in time.
 - With shuffled scan directions six runs gain at most 43, the real order gains 78.
 - It travels along: a star that stands still in the background is ruled out by 21 errors.
 - Gaia's own quality column gives a line of 55°.
 - An unrelated star this close is expected in about 1 of 250,000 cases.
+- A test of another kind agrees. When the pair dims in an eclipse, Gaia's dot moves toward the light that stays. That motion puts the dot 28 ± 6 thousandths of an arcsecond away from the pair, toward 79°. A third star with a third of the light at this gap should pull it by about 23. So the third star is on the 64° side, not at 244°.
 - Not perfect: my own older program gets the same gap (0.070") but no clear direction.
 
 **How much could I have missed?** I put artificial third stars into the data. In the first 46 pairs, one with 5 % of the light is found 15 times at 0.06" and 43 times at 0.10". One with 10 % is found 42 times at 0.06" and every time from 0.10" on. So a third star with a tenth of the light between 0.06" and 0.15" would hardly have been missed.
@@ -86,7 +125,8 @@ I ran the same program on 111 white dwarfs with a small star in a tight orbit: 7
 | File | What is in it |
 |---|---|
 | [companions.csv](companions.csv) | The six pairs that DR4 lists as two stars, with numbers, gaps and motions |
-| [split.csv](split.csv) | The brightness groups of the two merged ones |
+| [split.csv](split.csv) | The brightness groups of MGAB-V980 and TCP J20560448+3052287 |
+| [split2.csv](split2.csv) | The same for V345 Pavonis, VZ Sextantis and RX J0127.8+3808 |
 | [white_dwarf_pairs_111.csv](white_dwarf_pairs_111.csv) | All 111 white dwarf pairs, also those with nothing |
 
 Gaps come from the visits in which Gaia saw both stars at the same moment, except for AN UMa, where it is the difference of the catalogue places.
@@ -95,7 +135,7 @@ Gaps come from the visits in which Gaia saw both stars at the same moment, excep
 
 A picture with adaptive optics or from Hubble would show all of these at once. For TCP J20560448+3052287 a few more years of Gaia (DR5) will tell whether the neighbour moves along. A spectrum of CG Dra that keeps out the neighbour's light could show the real donor star for the first time.
 
-A tenth case, the third star of the erupting pair V2690 Cygni, is on the page about [hidden companions](../hidden-companions/README.md#v2690-cygni-a-third-star).
+Two more, the third stars of V542 Cygni and of the erupting pair V2690 Cygni, are on the page about [hidden companions](../hidden-companions/README.md#v2690-cygni-a-third-star).
 
 If you know an earlier report of any of these companions, please open an issue and I'll add it.
 
