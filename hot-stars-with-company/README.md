@@ -182,6 +182,7 @@ All 112 stars are in [cool_partner_test.csv](cool_partner_test.csv).
 If one star of a merged pair gets brighter, the merged dot moves a little toward it. The idea is old ([Wielen 1996](https://ui.adsabs.harvard.edu/abs/1996A%26A...314..679W)). I took 92 single positions from Gaia and asked how the dot moves with the rhythm, which I took from another telescope (ZTF, 3,048 brightness points).
 
 - **When the light is up, the dot sits farther from the second star:** 0.74 ± 0.23 thousandths of an arcsecond. That is what the bright star would do. The second star would push it about 4 the other way, and that is ruled out by about 20 times the error.
+- **I tried to break that.** The shift points the same way in both halves of the years, in every second visit, with a simpler model, and with the gap from Marquart's program instead of mine. Of 2,000 wrong rhythms only 4 do as well. When I leave the timing open, the dot picks a moment only 6 degrees (22 minutes) away from the one the light gives. The weakest case: without the five visits that help most, the shift is about half as large and two times its error.
 - **Gaia's own brightness list shows the same rhythm** in all three colours, in step with ZTF within 6 degrees. So it comes from this dot and not from a neighbour.
 - **The rhythm hasn't slipped in eight years.** Star spots rarely keep time like that. Two stars circling each other do.
 
