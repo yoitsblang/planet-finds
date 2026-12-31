@@ -1,12 +1,12 @@
 # Exploding white dwarfs with company
 
-**Status, 31 December 2026: eight exploding white dwarfs with a close neighbour star, seen in Gaia's fourth release (DR4). Seven of the neighbours travel along with the exploding pair, which makes them triple stars. For one the question is open. A ninth system, a quiet white dwarf pair that eclipses, turned out to be a triple as well.** Nothing here has been checked with a picture from another telescope yet.
+**Status, 31 December 2026: eight exploding white dwarfs with a close neighbour star, seen in Gaia's fourth release (DR4). Six of the neighbours clearly travel along with the exploding pair, which makes them triple stars. One more (MGAB-V980) is probably a triple, and for one the question is open. A ninth system, a quiet white dwarf pair that eclipses, turned out to be a triple as well.** Nothing here has been checked with a picture from another telescope yet.
 
 ## In short
 
 In a dwarf nova a white dwarf pulls gas from a small star that circles it every few hours. Every few weeks or months the gas lights up. Theory says that many of these pairs should have grown up as triples, because a third star can push the inner two together. The [published list](https://arxiv.org/abs/2501.14025) of such third stars (49 systems, made with DR3) starts at about 150 times the distance from Earth to the Sun, while its authors expect third stars down to about 10 times. DR4 shows closer pairs, so I looked there.
 
-- **MGAB-V980** has a red dwarf only 0.08 arcseconds away that moves with it. Gaia lists the two as one star.
+- **MGAB-V980** has a red dwarf only 0.08 arcseconds away that probably belongs to it. Gaia lists the two as one star.
 - **TCP J20560448+3052287** has a neighbour at 0.20 arcseconds that hides it. When the dwarf nova is quiet, nine tenths of the light in Gaia's dot come from the neighbour. The dwarf nova itself is then near magnitude 21.3, not 18.7.
 - **CG Draconis**: the orange star in its spectrum, which never fitted its orbit, is a separate star 0.22 arcseconds away.
 - **EM Cygni**: the third star that was found in its spectrum in 2000 is now seen as a dot of its own, 0.51 arcseconds away.
@@ -29,9 +29,9 @@ Two known dwarf novae passed clearly, a third (V792 Cyg, below) only at the limi
 | Dwarf nova | G 18.5 to 20.0 | G 17.3 to 21.4 |
 | Which one is brighter | changes, and the direction flips by 180° when it does | the same |
 | Does the gap change over five years? | no: -0.6 ± 0.5 and 0.1 ± 0.6 thousandths of an arcsecond a year | -0.4 ± 1.1 and -2.3 ± 1.8, too rough to say |
-| Verdict | **moves together, very likely a triple** | **real neighbour, open whether it belongs** |
+| Verdict | **probably a triple** | **real neighbour, open whether it belongs** |
 
-**MGAB-V980.** Only 6 % of the field stars around it move as similarly to it as this one does. Over all 1,556 stars, a stranger as bright, as close and with the same motion is expected about 0.01 times. The steady star is red (BP-RP 2.8 ± 0.3), so a red dwarf. The distance is poorly known, because the outbursts shift the merged dot and spoil Gaia's parallax (3.4 ± 0.5). With 300 to 500 parsecs the two are roughly 25 to 40 Earth-Sun distances apart. I know of no exploding white dwarf with a third star seen that close, but I may have missed one. The [ZTF](https://www.ztf.caltech.edu/) light curve shows an outburst every 11 to 14 days and also flat stretches, as dwarf novae of the Z Cam kind do. I found no spectrum of it.
+**MGAB-V980.** The gap stays the same within the errors, but the stars in this field all move slowly: 16 % of random pairs of field stars would look just as steady, and up to 42 % if I use the program's own fit with careful errors. Over all 1,556 stars I expect 0.03 to 0.08 strangers as close and as steady as this one. So it is probably a triple, not certainly. (Corrected on 31 December: an earlier version of this page said 6 % and 0.01, because I had compared with the motion that Gaia lists for the merged dot, and the outbursts spoil that number.) The steady star is red (BP-RP 2.8 ± 0.3), so a red dwarf. The distance is poorly known, because the outbursts shift the merged dot and spoil Gaia's parallax (3.4 ± 0.5). With 300 to 500 parsecs the two are roughly 25 to 40 Earth-Sun distances apart. I know of no exploding white dwarf with a third star seen that close, but I may have missed one. The [ZTF](https://www.ztf.caltech.edu/) light curve shows an outburst every 11 to 14 days and also flat stretches, as dwarf novae of the Z Cam kind do. I found no spectrum of it.
 
 **TCP J20560448+3052287.** What the catalogues list for this star between outbursts (brightness, colour, distance) is mostly the neighbour's. The true outburst is at least 4 magnitudes, not 2. A chance neighbour can't be ruled out here. Over all 1,556 stars I expect about two unrelated stars this close, so closeness alone proves nothing.
 
