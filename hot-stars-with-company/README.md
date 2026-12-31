@@ -1,6 +1,6 @@
 # Hot stars with company: eleven close pairs around stars that may have been stripped
 
-**Status, 31 December 2026: eleven pairs, all seen by two separate programs in the same Gaia data. In six of them the second star has been seen to travel along. One of the eleven is a known hot subdwarf, the others are called hot from their ultraviolet light or colours. No telescope has taken a picture of the pairs yet.**
+**Status, 31 December 2026: eleven pairs, all seen by two separate programs in the same Gaia data. In four of them the second star has been seen to travel along, in two more it is likely. One of the eleven is a known hot subdwarf, the others are called hot from their ultraviolet light or colours. No telescope has taken a picture of the pairs yet.**
 
 ## In short
 
@@ -43,11 +43,11 @@ The line is given from 0 to 180 degrees, north through east. Which end the cool 
 | J0952-1733 | 5684167394081188736 | 16.2 | 0.107", 118° | 0.102", 117° | 388 | open, leans to yes |
 | J1359-3054 | 6173348947732101504 | 16.7 | 0.087", 174° | 0.085", 174° | 419 | **yes** |
 | J1420-7331 | 5796534080836829952 | 15.7 | 0.134", 127° | 0.133", 127° | 1058 | **yes** |
-| J1646-6323 | 5817868970113542656 | 16.4 | 0.130", 113° | 0.132", 110° | 138 | **yes** |
+| J1646-6323 | 5817868970113542656 | 16.4 | 0.130", 113° | 0.132", 110° | 138 | likely (faint second star) |
 | J2115+3614 | 1867801188785803904 | 15.7 | 0.098", 79° | 0.094", 78° | 522 | can't tell |
 | J1649-2417 | 6046906274474051456 | 16.3 | 0.130", 160° | 0.129", 159° | 572 | can't tell; behind dust, colours unsure |
 | J2229+2643 | 1880782332291949056 | 16.6 | 0.091", 45° | 0.084", 42° | 134 | **yes**; faint for a stripped star, maybe a hot white dwarf |
-| J1634+2144 | 1297916546800376320 | 16.8 | 0.110", 140° | 0.105", 146° | 76 | **yes** |
+| J1634+2144 | 1297916546800376320 | 16.8 | 0.110", 140° | 0.105", 146° | 76 | likely (faint second star) |
 
 Seven of the eleven were not on this page before. I had planned to show new pairs only when nearly all hot stars on my list are tested. But I had also decided that every answer of this check gets published, so here they are. How common such pairs are is still open, and I give no number for it yet.
 
@@ -63,7 +63,7 @@ Both programs read the same Gaia data. So a mistake in my program is now very un
 
 His program also measures how the second star moves against the first. A star that only happens to stand far behind would be left behind while the hot star moves on. I fixed the rule first (errors taken four times larger than printed, and 1 thousandth of an arcsecond a year of doubt in the catalogue's motion). Then I tested it on 14 single hot stars with made-up companions: of 14 real partners it called 11 right and left 3 open, of 14 strangers it called 13 right and left 1 open. It got none wrong.
 
-**Six of the eleven travel along**: J1539+0933, J1359-3054, J1420-7331, J1646-6323, J2229+2643 and J1634+2144. In J1646-6323 the hot star moves 11.0 thousandths of an arcsecond a year, the second one differs from that by only 1.1 ± 0.7. My own, coarser test had leaned to a stranger there. It was wrong. The other five move too slowly to say. None is called a stranger. The numbers are in [motion.csv](motion.csv).
+**Four of the eleven travel along**: J1539+0933, J1359-3054, J1420-7331 and J2229+2643. **Two more are likely**: J1646-6323 and J1634+2144. Their numbers look just as good, but their second stars have only a tenth of the light. The author of the program warns that motions of such faint stars can be wrong, and in my own test runs they were typically off by 2.4 thousandths of an arcsecond a year, against 0.8 for brighter ones. (Until 31 December, 9 a.m. New York time, this page counted these two as shown.) In J1646-6323 the hot star moves 11.0 thousandths of an arcsecond a year, the second one differs from that by only 1.1 ± 0.7. My own, coarser test had leaned to a stranger there. It was wrong. The other five move too slowly to say. None is called a stranger. The numbers are in [motion.csv](motion.csv).
 
 ## J1539+0933: the two stars travel together
 
