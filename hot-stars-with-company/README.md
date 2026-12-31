@@ -25,7 +25,7 @@ The line is given from 0 to 180 degrees, north through east. Which end the cool 
 - **Gaia's own flag.** The catalogue column `ipd_gof_harmonic_phase` shows in which direction a star's image looks stretched. I did not use it in the search. It agrees to 2°, 1°, 4° and 1°. It comes from the same observations, but from Gaia's own software.
 - **A known pair as a test.** PG 1718+519, a hot star that Hubble split in 2002, came out at 0.244" and 124°. Gaia DR4 lists it at 0.244" and 124°.
 - **The colours.** With the dust the map shows, no single star fits the measured light. A hot star plus a cool one does: misfit 41 against 6, 117 against 8, 119 against 7 and 32 against 4.
-- **Chance neighbours.** Counting the stars around them, an unrelated star this close is expected once in about 40,000 cases (J1539+0933), 16,000 (J2002+4959), 30,000 (J1901+5141) and 130,000 (J0952-1733).
+- **Chance neighbours.** Counting the stars around them (within 3 arcminutes, down to 2.5 magnitudes fainter), an unrelated star this close is expected once in about 240,000 cases (J1539+0933), 7,800 (J2002+4959), 39,000 (J1901+5141) and 74,000 (J0952-1733).
 
 ## How far apart are they really?
 
@@ -79,6 +79,7 @@ The search goes on. Three of the four came from the first 100 or so hot stars fa
 
 ## Corrections
 
+- 31 December 2026, 1:21 AM Eastern: the numbers for chance neighbours are recounted. Before, the four had not all been counted the same way (different circles and brightness limits). The old numbers were 40,000, 16,000, 30,000 and 130,000. A chance neighbour stays unlikely for all four.
 - 30 December 2026, 11:02 PM Eastern: J1539+0933 added. The first version of this page had let the hot star's temperature run free, which gave 17,000 to 22,500 K, too cool for a hot subdwarf, and so also slightly wrong cool stars and distances. Now it is held at realistic values. The first version also said that the line of J0952-1733 was not settled. That was a fault of my fit, which had started from too few directions. Started from all sides it gives 118°.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
