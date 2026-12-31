@@ -48,8 +48,11 @@ Does the third star belong to the pair, or does it only stand behind it? It very
 
 *(This section was improved an hour after it first went up: the sky background is now fitted too. The first version had the gap at 0.130.)*
 
+## A weaker candidate
+**Gaia DR4 4468500398715041408** (18 01 31.5 +02 24 06, magnitude 16.3 to 17.9, listed as a possible dwarf nova) has the same sign with a strength of 29. The gap is 3.7 ± 0.4 mas, position angle 74 degrees, and it does not change. One star fits with a misfit of 123 for 49 measurements, two with a fixed gap 50 for 47. It turns redder when it fades, so the steady light seems to be a redder star. Nothing else is known to me about it.
+
 ## How it was tested
-- **Chance.** 444 stars went through the same search twice, the second time with mixed-up scan directions. Real: 11 hits. Mixed up: none.
+- **Chance.** 944 stars went through the same search twice, the second time with mixed-up scan directions. Real: 16 hits. Mixed up: 1, and a weak one (strength 17). Tol 26, V2690 Cygni and V542 Cygni have strengths of 72, 54 and 36.
 - **Planted shifts.** Shifts of 1 mas put into 126 other stars were found again in 88 percent of them, with an error of about 0.1 mas.
 - **Known cases.** For about 10 of 12 stars on Gaia's official list of such movers, the program gave the official shift. None of the three stars here is on that list.
 - **The camera's own errors.** A shift that depends on brightness or colour in the camera would point along the scan every time, not along one line in the sky. That was fitted at the same time.
