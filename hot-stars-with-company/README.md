@@ -79,6 +79,7 @@ A star had to pass four hurdles: a gain of more than 5; a gap between 0.04" and 
 - **Scrambled data give nothing.** I took 82 of these stars, mixed up the directions of their passes first and then ran the same four hurdles. None passed.
 - **Background stars are too rare.** From the real number of stars around each one, about 1.8 strangers would be expected in the whole sample.
 - **6 travel along** with the hot star by the motion test above. 13 more look the same but have a tenth of the light or less, so I only call them likely. 29 are open. 1 moves against its hot star: a stranger, or an orbit seen in motion.
+- **The plain colours ask for a cool star too.** For 23 of these pairs there are enough ordinary brightness measurements, from blue to infrared. In 18 of them a hot star alone doesn't fit, but a hot and a cool one together do. Among 19 hot stars drawn at random, where no partner was seen, that is so for 5. The rule was fixed before I looked at those 19. Luck would give such a difference about once in 1,000 tries.
 - **For four of them a spectrum exists.** [Lei and others (2023)](https://arxiv.org/abs/2211.12323) list J0023+2419, J0054+0605, J0739+1758 and J2127+3118 as real hot subdwarfs, with 27,600 to 35,500 degrees. In three of them they also saw the light of a cool star.
 
 **Weak spots**
