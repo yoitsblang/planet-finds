@@ -29,11 +29,11 @@ So the search is good for third stars between about 0.08 and 0.35 arcseconds tha
 
 - 76 systems from Gaia's list of 126 candidates: all those fainter than magnitude 13. 21 of them are called solid, 6 uncertain, 49 refuted. The refuted ones are in because a hidden neighbour could have caused the false alarm. In no case did I see one.
 - 30 systems that other groups have published since then (most of BH27 to BH52, and a few more). BH42 is one of them.
-- 7 brighter ones with another part of the same program: BH2, BH3, BH12, BH15, BH17, BH29, BH37. Nothing there. For these I have not tried test stars, so I can't say how faint a star would have been seen. Marquart's own catalogue covers stars this bright and lists none of them as a pair.
+- 7 brighter ones with another part of the same program: BH2, BH3, BH12, BH15, BH17, BH29, BH37. Nothing there. Test stars around these came back in 21 of 21 tries: 10 % of the light at 0.08 arcseconds, 3 % at 0.15 and at 0.3. Marquart's own catalogue covers stars this bright and lists none of them as a pair.
 
 ## What it means
 
-Only one of these systems has a third star of this kind. For 20 of the 21 fainter solid ones the images would show even a third star with 3 % of the light between 0.15 and 0.3 arcseconds. None is there. So at most about 14 % of such systems can have one there (95 % confidence).
+Only one of these systems has a third star of this kind. For 25 of the 26 solid ones the images would show even a third star with 3 % of the light at 0.15 and at 0.3 arcseconds. None is there. So at most about 11 % of such systems can have one there (95 % confidence).
 
 This does not speak against star clusters as the birthplace. The computer models of Tanikawa and Tokuno give 10 to 20 % of the black holes a third star, but most of those sit around 10,000 Earth-Sun distances out, far beyond my range. What is new is the part closer in, for all systems at once. Whoever has a model that makes close third stars can test it against this.
 
@@ -43,6 +43,7 @@ This does not speak against star clusters as the birthplace. The computer models
 - A third star with less than 3 % of the light stays hidden. That includes most small red dwarfs next to a giant.
 - 4 very red candidates (BHOI-046, BHOI-075, BHOI-072, BHOI-044) give a signal at 0.02 arcseconds. Marquart warns that very red stars do that when they are single. I count them as nothing.
 - The strongest signals below the limit are BHOI-030 and BHOI-047, both at 2 % of the light. They reach a quarter of what I ask for. I don't call them anything.
+- Added on 31 December, 2:30 PM: the first version of this page had no test stars for the 7 brighter systems. When I made up for that, I saw that I had searched those 7 only out to 0.25 arcseconds. They are now searched further out as well, and still show nothing. The test stars for them are drawn with the program's own star shapes (the other of its two sets), so real ones would be a little harder to find.
 - The rule was fixed before the fits. The range ended at 0.25 arcseconds at first. I widened it to 0.4 after BH42 showed that the program reaches that far.
 
 ## A second question: how dark are they?
@@ -65,6 +66,7 @@ If the unseen body shone a little, the image would be stretched, and the stretch
 
 - `systems.csv`: all 106 systems with the best second star the program could find, and how little it helps
 - `test_stars.csv`: every test star I put in, and what came back
+- `bright_systems.csv`: the same for the 7 brighter systems, real images and test stars
 - `how_dark.csv`: the second question, with the control stars
 
 This work has made use of data from the European Space Agency (ESA) mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC).
