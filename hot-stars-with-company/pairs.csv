@@ -1,0 +1,4 @@
+name,gaia_dr4_source_id,ra_deg,dec_deg,G,gap_mas,line_deg_mod180,gaia_ipd_gof_harmonic_phase_deg,gaia_ipd_gof_harmonic_amplitude,ruwe,gaia_parallax_mas,gaia_parallax_error_mas,galex_nuv_minus_G,status
+J2002+4959,2087813495561962880,300.6404876,49.9985338,16.39,140,177,176.3,2.08,4.69,0.79,0.14,-0.2,pair clear; hot star clear
+J1901+5141,2134017486716016384,285.3789117,51.6834979,15.47,132,23,27.2,2.48,8.63,0.68,0.16,,pair clear; hot star from colours only
+J0952-1733,5684167394081188736,148.0271448,-17.5533460,16.21,110,115,116.7,3.59,4.03,0.80,0.16,-0.1,pair likely; line not settled (22 deg fits nearly as well)

@@ -11,6 +11,7 @@ Work on planets around other stars with public data: which "planets" are somethi
 | [gaia-nebula-labels](gaia-nebula-labels/README.md) | A warning for anyone looking for planetary nebulae in Gaia DR4: the release calls most catalogued ones young stars. Counts, a table and a workaround |
 | [steady-glow](steady-glow/README.md) | Five dusty stars that fade 3 to 12 times while their oxygen glow stays the same. What they are is not known; a list for anyone with a spectrograph |
 | [hidden-partners](hidden-partners/README.md) | 94 open TESS planet candidates whose star has a close partner that the usual lists do not have, so the listed planet size cannot be trusted. Also: 16 mirrored angles in ExoFOP's companion table, with the corrections |
+| [hot-stars-with-company](hot-stars-with-company/README.md) | **New.** Three hot, probably stripped stars that are really two lights 0.11 to 0.14 arcseconds apart: too far for the visible partner to have done the stripping alone. Candidates, no spectrum or outside check yet |
 | [hidden-companions](hidden-companions/README.md) | **New.** Three hidden companions given away by a moving dot: the third star of V542 Cygni, suspected since 2010 and now seen apart, a partner beside the 85,000-degree dead star of the nebula Tol 26, and a third star beside the erupting pair V2690 Cygni |
 
 None of this is a discovery of a new confirmed planet. Every page says who was first, what was tested, what failed and what is still open.
