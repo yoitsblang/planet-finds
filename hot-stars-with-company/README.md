@@ -30,14 +30,31 @@ The line is given from 0 to 180 degrees, north through east. Which end the cool 
 
 A cool star's temperature says roughly how bright it is, so its distance can be guessed. For J2002+4959 that gives 1,040 to 1,370 parsecs. Gaia's distance for the pair is 1,080 to 1,540 parsecs. So both stars seem to be at the same place, with about **150 to 190 times the distance from Earth to Sun** between them. For the others the same sum gives about 95 to 150, less certain.
 
+## J1901+5141: the cool star spins fast
+
+*Added 30 December 2026, 10:55 PM Eastern.* J1901+5141 gets a little brighter and dimmer every **2.78 days**.
+
+- **From the ground (ZTF):** 4,845 measurements, a swing of 0.005 magnitudes, 14 times stronger than anything in shuffled data. It is there in green, red and near infrared, and in separate data sets.
+- **From space (TESS):** I fixed the test before looking. The period range around 2.78 days had to beat 99 % of the other ranges between 1 and 6 days, and the swing had to come from this star and not from the two much brighter ones 27" and 39" away. Both hold: it beats all 35 others, and the swing fits this star's position best in 10 of 14 runs and on average.
+- **It is not an orbit.** The strength changes between 0.002 and 0.009 magnitudes from year to year, and the timing wanders. That is how a turning star with dark spots behaves.
+- **It is the cool star.** The swing grows with the cool star's share of the light. If it were the same everywhere on the hot star it would shrink toward the red.
+
+![The 2.78-day swing](spin.png)
+
+*Grey line on the right: what a swing of 2.1 % on the cool star alone would give in each colour. Real spots stand out a bit more in green, as the first point does.*
+
+An ordinary old star of this kind takes weeks to turn once. There are three simple ways to get a fast one: it is young; it has a close partner of its own that keeps it turning; or it swallowed gas that the dying neighbour blew off, and that spun it up. In 2020 Pelisoli and others found that the cool partners of hot subdwarfs often turn fast, and took it as a trace of such feeding. Those partners are thought to be much closer than this one. I can't tell the three apart without a spectrum.
+
 ## What is weak here
 
 - "Hot subdwarf" is my reading of colours and ultraviolet light. **There is no spectrum.** I did not find one for these three, and I could not search every catalogue. If you know one, please tell me.
 - J1901+5141 has no ultraviolet measurement in GALEX. It is called hot because of its blue colour alone (U-B = -0.73). A far more distant ordinary hot star with a red giant is unlikely, but not excluded.
 - For the hot star I get a true brightness near 6 (absolute G), which is faint for a hot subdwarf. My temperatures are rough, and Gaia's distances suffer when a star is a hidden pair.
+- The fast star in J1901+5141 need not be the one seen 0.13" away. There could be two cool stars.
+- Gaia's own brightness data can't confirm the 2.78 days: for a hidden pair they jump by 5 % with the direction of the pass.
 - For J0952-1733 a second direction fits nearly as well. Gaia's flag is what favours 115°.
 - I don't give the brightness of the second light from the strips, because in tests with known pairs my program makes it too faint.
-- I looked in ZTF for the small brightness swings a third star close in could cause. J2002+4959 (2,008 measurements) shows none above about 0.003 magnitudes, J0952-1733 (463) none above about 0.005. A close partner in an unlucky position would not show, so this rules out little. J1901+5141 is not done yet.
+- I looked in ZTF for the small brightness swings a third star close in could cause. J2002+4959 (2,003 measurements) shows none above about 0.002 magnitudes, J0952-1733 (459) none above about 0.004. A close partner in an unlucky position would not show, so this rules out little. J1901+5141 does swing, see above, but not like an orbit.
 
 ## Who was first
 
@@ -47,7 +64,7 @@ A cool star's temperature says roughly how bright it is, so its distance can be 
 
 ## How to check it
 
-My search program is not published. The result doesn't depend on trusting it: run any two-star fit on the DR4 epoch images of these three numbers, or look at them with a camera that reaches 0.1" (speckle, adaptive optics or Hubble). A spectrum would settle what the stars are. `pairs.csv` has the numbers and `figure.py` makes the picture from public magnitudes (Gaia synthetic photometry, 2MASS, AllWISE).
+My search program is not published. The result doesn't depend on trusting it: run any two-star fit on the DR4 epoch images of these three numbers, or look at them with a camera that reaches 0.1" (speckle, adaptive optics or Hubble). A spectrum would settle what the stars are. `pairs.csv` has the numbers and `figure.py` and `figure_spin.py` make the pictures from public data (Gaia synthetic photometry, 2MASS, AllWISE, ZTF, TESS).
 
 The search goes on. Two of the three came from the first few dozen hot stars, picked because their positions in Gaia looked untidy. J1901+5141 turned up in a different search, among objects taken for possible quasars. So they say nothing yet about how common such pairs are.
 
