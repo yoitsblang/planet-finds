@@ -67,7 +67,7 @@ His program also measures how the second star moves against the first. A star th
 
 ## 49 more pairs
 
-*Added 31 December 2026.* After the check I let Marquart's program look at all 2,112 clean hot stars I had loaded by then, a good quarter of my list. So these pairs were found with his program, not with mine. His own catalogue covers stars brighter than magnitude 13 and contains none of them. Mine are all fainter.
+*Added 31 December 2026.* After the check I let Marquart's program look at all 2,312 clean hot stars I had loaded by then, a good quarter of my list. So these pairs were found with his program, not with mine. His own catalogue covers stars brighter than magnitude 13 and contains none of them. Mine are all fainter.
 
 ![Gap and light of every second star](more_pairs.png)
 
@@ -77,9 +77,10 @@ A star had to pass four hurdles: a gain of more than 5; a gap between 0.04" and 
 - **Known pairs come out right.** For 10 stars Gaia itself lists a second star that close. The program puts it in the same place, 9 times within 0.002" and at worst 0.017" off.
 - **Gaia's own flag points the same way.** The column `ipd_gof_harmonic_phase` was not used. It agrees within 15° for 45 of the 49. Luck would give about 8.
 - **Scrambled data give nothing.** I took 82 of these stars, mixed up the directions of their passes first and then ran the same four hurdles. None passed.
-- **Background stars are too rare.** From the real number of stars around each one, about 1.8 strangers would be expected in the whole sample.
+- **Background stars are too rare.** From the real number of stars around each one, about 2.0 strangers would be expected in the whole sample.
 - **6 travel along** with the hot star by the motion test above. 13 more look the same but have a tenth of the light or less, so I only call them likely. 29 are open. 1 moves against its hot star: a stranger, or an orbit seen in motion.
-- **The plain colours ask for a cool star too.** For 23 of these pairs there are enough ordinary brightness measurements, from blue to infrared. In 18 of them a hot star alone doesn't fit, but a hot and a cool one together do. Among 19 hot stars drawn at random, where no partner was seen, that is so for 5. The rule was fixed before I looked at those 19. Luck would give such a difference about once in 1,000 tries.
+- **The plain colours ask for a cool star too.** I took ordinary brightness measurements from blue to infrared, which had no part in the search. 47 of the 49 pairs have enough of them. In 33 of the 47 a hot star alone doesn't fit, but a hot and a cool one together do. Among 36 hot stars drawn at random, where no partner was seen, that is so for 6. Luck would give such a difference about once in 1,000,000 tries. The rule was fixed after a first look at some of the pairs, but before the control stars and before the second half of the pairs. That second half alone gives 15 of 24 against 1 of 17. (Until 11 AM on 31 December this line covered only the first half and didn't say so.)
+- **200 more stars, no new pair.** I ran the next 200 hot stars the same day. None passes even the first hurdle. That fits how I load them: stars with untidy values in Gaia's catalogue come first, so the pairs were mostly at the front. It also means that 49 of 2,112 is no measure of how common such pairs are. I can say that only when nearly the whole list is tested.
 - **For four of them a spectrum exists.** [Lei and others (2023)](https://arxiv.org/abs/2211.12323) list J0023+2419, J0054+0605, J0739+1758 and J2127+3118 as real hot subdwarfs, with 27,600 to 35,500 degrees. In three of them they also saw the light of a cool star.
 
 **Weak spots**
@@ -145,11 +146,15 @@ The question is old. [Heber and others (2002)](https://arxiv.org/abs/astro-ph/02
 | J1813+0653 | 4478006677464647040 | He-sdOB + K3V | 0.158" | 2 % | 8 % | 20 | 0° | **new** | open |
 | J2127+3118 | 1853416896629422464 | sdB + K7V | 0.137" | 2 % | 6 % | 20 | 0° | **new** | likely |
 
+**The 15 brightest.** *Added later the same day.* Stars brighter than magnitude 13 need another part of Marquart's program, which reads the full pictures. Of these 15, one has a second star: J0107+5110 (Gaia DR4 404392370879544576), 0.139" apart. Marquart's own catalogue already has that pair. Its second star has 4 % of the light where the spectrum asks for 68 %, so it looks like a third star, with the cool star of the spectrum still close in. The other 14 show nothing: the program gains at most 0.14 per picture strip, against 2.26 for the pair. Normal doubles would give about 4 of 15. Together with the 112 above that makes 11 of 127, where normal doubles would give about 26. All 15 are in [cool_partner_bright.csv](cool_partner_bright.csv).
+
+One correction to my own rule: I had written down a limit of 5 before I ran these 15. That number belongs to the program for faint stars. The one for bright stars counts differently, and even the known pair would have failed. I now use 0.25, the figure Marquart gives for these fits. Any limit from 0.15 to 2.2 gives the same answer. I haven't planted test stars in these 15.
+
 **Weak spots**
 - The light that the spectrum asks for is a rough figure, good to about a factor of 2.5. It comes from the two temperatures and from normal sizes. Where the second star is much fainter than that, the light I see could be a third star, with the cool star of the spectrum still close in.
 - Distances are uncertain for these faint stars, and with them the comparison with normal doubles. It uses the [counts of Duquennoy and Mayor (1991)](https://ui.adsabs.harvard.edu/abs/1991A%26A...248..485D). For the 102 stars with a distance good to 20 %, it is 6 seen against about 20 expected.
 - The 131 stars were picked with the help of Gaia's positions. Pairs that spoil those positions may have been left out, so 10 can be too low.
-- Of the 131 stars, 15 are too bright for this program (G below 13) and 4 have the light of a brighter neighbour mixed into their colours. They are left out. Two of the 15 are in Marquart's own catalogue. One, Gaia DR4 404392370879544576, is a pair there: 0.139" apart, with 4 % of the light where the spectrum asks for 68 %. That looks like a third star.
+- Of the 131 stars, 4 have the light of a brighter neighbour mixed into their colours. They are left out.
 
 All 112 stars are in [cool_partner_test.csv](cool_partner_test.csv).
 
@@ -216,6 +221,7 @@ The search goes on. Three of the four came from the first 100 or so hot stars fa
 
 ## Corrections
 
+- 31 December 2026, 11:10 AM Eastern: the colour check now covers all 49 new pairs. The first version covered 25 of them and read as if it were all. The 15 brightest stars with a cool star in the spectrum are added. For them I had first written down a wrong limit, which is explained there.
 - 31 December 2026, 1:21 AM Eastern: the numbers for chance neighbours are recounted. Before, the four had not all been counted the same way (different circles and brightness limits). The old numbers were 40,000, 16,000, 30,000 and 130,000. A chance neighbour stays unlikely for all four.
 - 30 December 2026, 11:02 PM Eastern: J1539+0933 added. The first version of this page had let the hot star's temperature run free, which gave 17,000 to 22,500 K, too cool for a hot subdwarf, and so also slightly wrong cool stars and distances. Now it is held at realistic values. The first version also said that the line of J0952-1733 was not settled. That was a fault of my fit, which had started from too few directions. Started from all sides it gives 118°.
 
