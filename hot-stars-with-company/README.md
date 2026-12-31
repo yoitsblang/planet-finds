@@ -1,6 +1,6 @@
 # Hot stars with company: 65 close pairs around stars that may have been stripped
 
-**Status, 31 December 2026: 65 hidden pairs in three steps. (1) Eleven pairs that I found with my own program, all confirmed by a second program in the same Gaia data. (2) [49 more](#49-more-pairs) that the second program found among 2,112 hot stars. (3) [Eight pairs](#is-the-cool-star-the-one-that-did-it) among hot stars with a cool star in the spectrum, three of them already in step 2. About the first eleven: In four of them the second star has been seen to travel along, in two more it is likely. One of the eleven is a known hot subdwarf, the others are called hot from their ultraviolet light or colours. No telescope has taken a picture of the pairs yet.**
+**Status, 31 December 2026: 65 hidden pairs in three steps. (1) Eleven pairs that I found with my own program, all confirmed by a second program in the same Gaia data. (2) [49 more](#49-more-pairs) that the second program found among 2,112 hot stars. (3) [Eight pairs](#is-the-cool-star-the-one-that-did-it) among hot stars with a cool star in the spectrum, three of them already in step 2. About the first eleven: In four of them the second star has been seen to travel along, in two more it is likely. One of the eleven is a known hot subdwarf, one is a [white dwarf in a triple](#j22292643-three-stars-not-two), the others are called hot from their ultraviolet light or colours. No telescope has taken a picture of the pairs yet.**
 
 ## In short
 
@@ -46,7 +46,7 @@ The line is given from 0 to 180 degrees, north through east. Which end the cool 
 | J1646-6323 | 5817868970113542656 | 16.4 | 0.130", 113° | 0.132", 110° | 138 | likely (faint second star) |
 | J2115+3614 | 1867801188785803904 | 15.7 | 0.098", 79° | 0.094", 78° | 522 | can't tell |
 | J1649-2417 | 6046906274474051456 | 16.3 | 0.130", 160° | 0.129", 159° | 572 | can't tell; behind dust, colours unsure |
-| J2229+2643 | 1880782332291949056 | 16.6 | 0.091", 45° | 0.084", 42° | 134 | **yes**; faint for a stripped star, maybe a hot white dwarf |
+| J2229+2643 | 1880782332291949056 | 16.6 | 0.091", 45° | 0.084", 42° | 134 | **yes**; not a stripped star but a white dwarf, and [really three stars](#j22292643-three-stars-not-two) |
 | J1634+2144 | 1297916546800376320 | 16.8 | 0.110", 140° | 0.105", 146° | 76 | likely (faint second star) |
 
 Seven of the eleven were not on this page before. I had planned to show new pairs only when nearly all hot stars on my list are tested. But I had also decided that every answer of this check gets published, so here they are. How common such pairs are is still open, and I give no number for it yet.
@@ -169,6 +169,26 @@ All 112 stars are in [cool_partner_test.csv](cool_partner_test.csv).
 - **I tested the test.** I planted false second stars in hot stars that have none, some standing still behind, some travelling along. My first rule got one of ten strangers wrong, so I made it stricter and tried again on 24 fresh stars. No stranger passed as a partner and no partner as a stranger. A little more than half came out as "can't tell", which is what the test should say when it can't. (Later I found that 6 of the 24 were ordinary stars lit by a brighter neighbour. On the other 18 the result is the same.)
 - **The other three can't be settled this way.** They move by only 2 to 5 thousandths of an arcsecond a year. Their answer is "can't tell", not "no". With the better model above it is the same, though two of them lean to yes.
 
+## J2229+2643: three stars, not two
+
+*Added 31 December 2026.* One of my first eleven pairs (Gaia DR4 1880782332291949056, magnitude 16.6) turns out to be a triple.
+
+**What others found.** The light of this dot swings every 0.91076 days, about 21.9 hours. That was published in September 2026 in the [white dwarf catalogue of the DESI survey](https://arxiv.org/abs/2609.04314) (Swan and others, table F1): a white dwarf with a red dwarf right next to it. The white dwarf heats one side of the red dwarf, and every turn we see that bright side come and go. I ran into the same rhythm on my own while searching all my pairs for swings, and only then found that they were first.
+
+**What I add.** The second star that I see 0.09" away can't be that heated red dwarf. If they circle each other in 21.9 hours, they're only about 4 Sun radii apart, about two thousand times too close to be seen as two here. So either there are three stars, or the rhythm belongs to the second star and has nothing to do with the white dwarf. I wanted to know which.
+
+![The light and the place of the dot](triple.png)
+
+If one star of a merged pair gets brighter, the merged dot moves a little toward it. The idea is old ([Wielen 1996](https://ui.adsabs.harvard.edu/abs/1996A%26A...314..679W)). I took 92 single positions from Gaia and asked how the dot moves with the rhythm, which I took from another telescope (ZTF, 3,048 brightness points).
+
+- **When the light is up, the dot sits farther from the second star:** 0.74 ± 0.23 thousandths of an arcsecond. That is what the bright star would do. The second star would push it about 4 the other way, and that is ruled out by about 20 times the error.
+- **Gaia's own brightness list shows the same rhythm** in all three colours, in step with ZTF within 6 degrees. So it comes from this dot and not from a neighbour.
+- **The rhythm hasn't slipped in eight years.** Star spots rarely keep time like that. Two stars circling each other do.
+
+So the rhythm belongs to the bright star, and the star 0.09" away is a third one. It [travels along](#do-the-two-stars-travel-together). At the distance Gaia gives (about 880 parsecs) it's at least 75 to 80 times as far from the pair as the Earth is from the Sun.
+
+**Weak spots.** The shift is 3.2 times its error. I had asked for 3 before I looked. A first try with the brightness of the two stars in the strips leaned the same way but was too noisy to decide. That one star of the pair is a white dwarf with a red dwarf comes from the DESI spectrum, not from me. I found no mention of the third star, but I couldn't search every star database with a program. The numbers behind the picture are in [triple_light.csv](triple_light.csv) and [triple_position.csv](triple_position.csv).
+
 ## How far apart are they really?
 
 A cool star's temperature says roughly how bright it is, so its distance can be guessed. I held the hot star at 22,000 to 36,000 K, the usual range for hot subdwarfs, and took all fits that are nearly as good as the best.
@@ -211,6 +231,7 @@ An ordinary old star of this kind takes weeks to turn once. There are three simp
 
 - Hubble split hot subdwarfs only a little wider than these (0.22 to 0.32 arcseconds) in 2002 (Heber and others, arXiv astro-ph/0201096), and found that one of them, TON 139, is a triple.
 - The idea that a partner is always needed: Pelisoli and others 2020 (arXiv 2008.07522).
+- The 21.9-hour rhythm of J2229+2643, and that it comes from a white dwarf with a heated red dwarf: Swan and others, September 2026 (arXiv 2609.04314). The idea of finding hidden partners by a dot that moves with its light: Wielen 1996.
 - Pairs of 40 to 250 milliarcseconds from the same Gaia strips: Thomas Marquart, December 2026 (arXiv 2612.32202), 183,277 pairs among stars brighter than magnitude 13. Mine are all fainter, so they are outside that search. The credit for showing that the strips can do this is Marquart's.
 
 ## How to check it
