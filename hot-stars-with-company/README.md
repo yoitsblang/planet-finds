@@ -1,6 +1,6 @@
 # Hot stars with company: four close pairs around stars that may have been stripped
 
-**Status, 30 December 2026: candidates, but strong ones. One of the four is a known hot subdwarf, the other three are called hot from their colours. No telescope has taken a picture of the pairs yet, and nobody outside has checked them. An independent check has been asked for.**
+**Status, 31 December 2026: candidates, but strong ones. One of the four is a known hot subdwarf, and its partner has now been seen to travel with it. The other three are called hot from their colours. No telescope has taken a picture of the pairs yet, and nobody outside has checked them. An independent check has been asked for.**
 
 ## In short
 
@@ -26,6 +26,17 @@ The line is given from 0 to 180 degrees, north through east. Which end the cool 
 - **A known pair as a test.** PG 1718+519, a hot star that Hubble split in 2002, came out at 0.244" and 124°. Gaia DR4 lists it at 0.244" and 124°.
 - **The colours.** With the dust the map shows, no single star fits the measured light. A hot star plus a cool one does: misfit 41 against 6, 117 against 8, 119 against 7 and 32 against 4.
 - **Chance neighbours.** Counting the stars around them (within 3 arcminutes, down to 2.5 magnitudes fainter), an unrelated star this close is expected once in about 240,000 cases (J1539+0933), 7,800 (J2002+4959), 39,000 (J1901+5141) and 74,000 (J0952-1733).
+
+## J1539+0933: the two stars travel together
+
+*Added 31 December 2026, 2:49 AM Eastern.* This is the best single proof on this page. J1539+0933 moves across the sky by 7.1 thousandths of an arcsecond a year. A star that only happens to stand behind it would be left behind, and between 2015 and 2019 the gap would have changed by about 29. It changed by 1.
+
+![The gap over the years](together.png)
+
+- **The numbers.** Left free, the second star moves against the first by 0.3 ± 0.3 (east) and -0.7 ± 0.4 (north) thousandths of an arcsecond a year. That is zero within the errors, or a very slow drift as wide pairs have.
+- **Could a stranger happen to move the same way?** Of 906 stars within half a degree (down to 2.5 magnitudes fainter), 13 move like J1539+0933 to within 1.5 thousandths of an arcsecond a year. That is about 1 in 70, on top of the 1 in 240,000 for being in the same place.
+- **I tested the test.** I planted false second stars in hot stars that have none, some standing still behind, some travelling along. My first rule got one of ten strangers wrong, so I made it stricter and tried again on 24 fresh stars. No stranger passed as a partner and no partner as a stranger. A little more than half came out as "can't tell", which is what the test should say when it can't.
+- **The other three can't be settled this way yet.** They move by only 2 to 5 thousandths of an arcsecond a year, too little for these data. Their answer is "can't tell", not "no".
 
 ## How far apart are they really?
 
@@ -73,7 +84,7 @@ An ordinary old star of this kind takes weeks to turn once. There are three simp
 
 ## How to check it
 
-My search program is not published. The result doesn't depend on trusting it: run any two-star fit on the DR4 epoch images of these four numbers, or look at them with a camera that reaches 0.1" (speckle, adaptive optics or Hubble). A spectrum would settle what the stars are. `pairs.csv` has the numbers and `figure.py` and `figure_spin.py` make the pictures from public data (Gaia synthetic photometry, 2MASS, AllWISE, ZTF, TESS).
+My search program is not published. The result doesn't depend on trusting it: run any two-star fit on the DR4 epoch images of these four numbers, or look at them with a camera that reaches 0.1" (speckle, adaptive optics or Hubble). A spectrum would settle what the stars are. `pairs.csv` and `together.csv` have the numbers, and `figure.py`, `figure_spin.py` and `figure_together.py` make the pictures from public data (Gaia synthetic photometry, 2MASS, AllWISE, ZTF, TESS).
 
 The search goes on. Three of the four came from the first 100 or so hot stars fainter than magnitude 13, picked because their positions in Gaia looked untidy. J1901+5141 turned up in a different search, among objects taken for possible quasars. So they say nothing yet about how common such pairs are.
 
