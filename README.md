@@ -12,7 +12,7 @@ Work on planets around other stars with public data: which "planets" are somethi
 | [steady-glow](steady-glow/README.md) | Five dusty stars that fade 3 to 12 times while their oxygen glow stays the same. What they are is not known; a list for anyone with a spectrograph |
 | [hidden-partners](hidden-partners/README.md) | 94 open TESS planet candidates whose star has a close partner that the usual lists do not have, so the listed planet size cannot be trusted. Also: 16 mirrored angles in ExoFOP's companion table, with the corrections |
 | [hot-stars-with-company](hot-stars-with-company/README.md) | **New.** Four hot, probably stripped stars that are really two lights 0.11 to 0.14 arcseconds apart: too far for the visible partner to have done the stripping alone. One is a known hot subdwarf. One partner spins once in 2.8 days. Candidates, no outside check yet |
-| [hidden-companions](hidden-companions/README.md) | **New.** Three hidden companions given away by a moving dot: the third star of V542 Cygni, suspected since 2010 and now seen apart, a partner beside the 85,000-degree dead star of the nebula Tol 26, and a third star beside the erupting pair V2690 Cygni |
+| [hidden-companions](hidden-companions/README.md) | **New.** Four hidden companions given away by a moving dot: the third star of V542 Cygni, suspected since 2010 and now seen apart (confirmed with someone else's program), a partner beside the 85,000-degree dead star of the nebula Tol 26, a third star beside the erupting pair V2690 Cygni, and a faint neighbour of the flickering star J0721-2657 |
 
 None of this is a discovery of a new confirmed planet. Every page says who was first, what was tested, what failed and what is still open.
 

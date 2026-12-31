@@ -1,6 +1,6 @@
-# Three hidden companions, given away by a moving dot
+# Four hidden companions, given away by a moving dot
 
-When two stars are so close that they look like one dot, and only one of them changes its brightness, the dot shifts a little towards the brighter one. The Gaia satellite measures places so finely that this can be seen. The first two finds are below, the third and clearest one, [V542 Cygni](#v542-cygni-a-suspected-third-star-now-seen), further down.
+When two stars are so close that they look like one dot, and only one of them changes its brightness, the dot shifts a little towards the brighter one. The Gaia satellite measures places so finely that this can be seen. The first two finds are below. The clearest one, [V542 Cygni](#v542-cygni-a-suspected-third-star-now-seen), and a [new fourth one](#j0721-2657-a-flickering-star-with-a-faint-neighbour) are further down. Both have been checked with someone else's program.
 
 ![The dot moves as the star fades](gaps.png)
 
@@ -46,15 +46,29 @@ Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same t
 
 Does the third star belong to the pair, or does it only stand behind it? It very likely belongs: by chance only about one star in 100,000 has a neighbour this bright this close (my own estimate from the number of stars there). The first and the second half of the data also give the same gap within 5 thousandths of an arcsecond, but the pair moves so slowly across the sky that this alone proves little. At the poorly known distance (parallax 0.8 ± 0.2 mas) the gap would be very roughly 160 times the Earth-Sun distance.
 
+**Checked with someone else's program (31 December 2026).** Thomas Marquart's public [program for close pairs](https://github.com/ivh/gaia-binaries) ([study](https://arxiv.org/abs/2612.32202)), run unchanged, finds the same two lights: a gap of 0.122 arcseconds, line at 115 degrees (mine: 0.121 and 295, which is the same line; his fit does not say which end is which). Two stars fit better than one by a gain of 308 per window. Before running it I had fixed that more than 5 would count, with the gap within 0.02 arcseconds and the line within 15 degrees. It uses the same Gaia data, so it checks my program, not the data.
+
 *(This section was improved an hour after it first went up: the sky background is now fitted too. The first version had the gap at 0.130.)*
+
+## J0721-2657: a flickering star with a faint neighbour
+*Added 31 December 2026.* Gaia DR4 5613012499103493760 (07 21 50.2 -26 57 39) flickers without a clock between magnitude 16 and 18. I found no entry for it in the variable star index. Next to it, only 0.09 arcseconds away, sits a steady light about ten times fainter. Three results agree:
+
+| | Gap | Direction or line | Light of the neighbour, compared with the star |
+|---|---|---|---|
+| The dot moves when the star fades (strength 49) | - | 41 degrees | 0.08 |
+| My fit to the shape of the light | 0.090" | 40 degrees | - |
+| Marquart's program, unchanged (gain 49, limit fixed before: 5) | 0.095" | 43 degrees | 0.11 |
+
+- **What is it?** I don't know. It gets redder when it fades (green minus red goes from 0.8 to 1.2 in the ZTF survey). An erupting pair or a very young star would both fit. A spectrum would tell.
+- **Do the two belong together?** Not shown. An unrelated star this close is expected once in about 8,000 cases here. But I searched 944 stars, so finding one such stranger by luck is not out of the question. The motion of the neighbour can't be read yet, because the flicker disturbs it.
 
 ## A weaker candidate
 **Gaia DR4 4468500398715041408** (18 01 31.5 +02 24 06, magnitude 16.3 to 17.9, listed as a possible dwarf nova) has the same sign with a strength of 29. The gap is 3.7 ± 0.4 mas, position angle 74 degrees, and it does not change. One star fits with a misfit of 123 for 49 measurements, two with a fixed gap 50 for 47. It turns redder when it fades, so the steady light seems to be a redder star. Nothing else is known to me about it.
 
 ## How it was tested
-- **Chance.** 944 stars went through the same search twice, the second time with mixed-up scan directions. Real: 16 hits. Mixed up: 1, and a weak one (strength 17). Tol 26, V2690 Cygni and V542 Cygni have strengths of 72, 54 and 36.
+- **Chance.** 944 stars went through the same search twice, the second time with mixed-up scan directions. Real: 16 hits. Mixed up: 1, and a weak one (strength 17). Tol 26, V2690 Cygni, J0721-2657 and V542 Cygni have strengths of 72, 54, 49 and 36.
 - **Planted shifts.** Shifts of 1 mas put into 126 other stars were found again in 88 percent of them, with an error of about 0.1 mas.
-- **Known cases.** For about 10 of 12 stars on Gaia's official list of such movers, the program gave the official shift. None of the three stars here is on that list.
+- **Known cases.** For about 10 of 12 stars on Gaia's official list of such movers, the program gave the official shift. None of the first three stars here is on that list.
 - **The camera's own errors.** A shift that depends on brightness or colour in the camera would point along the scan every time, not along one line in the sky. That was fitted at the same time.
 - **Other hits, not claimed:** known neighbours, a nova with a [growing cloud](https://github.com/yoitsblang/missed-explosions/tree/main/nova_debris), the dusty star J1108-4952 (see [steady-glow](../steady-glow/README.md)), and cases that did not hold up.
 
