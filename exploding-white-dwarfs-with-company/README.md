@@ -133,10 +133,10 @@ So a third star with a fifth of the light from 0.10" on would hardly have been m
 
 | File | What is in it |
 |---|---|
-| [companions.csv](companions.csv) | The six pairs that DR4 lists as two stars, with numbers, gaps and motions |
-| [split.csv](split.csv) | The brightness groups of MGAB-V980 and TCP J20560448+3052287 |
-| [split2.csv](split2.csv) | The same for V345 Pavonis, VZ Sextantis and RX J0127.8+3808 |
-| [white_dwarf_pairs_111.csv](white_dwarf_pairs_111.csv) | All 111 white dwarf pairs, also those with nothing |
+| [companions.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/exploding-white-dwarfs-with-company/companions.csv) | The six pairs that DR4 lists as two stars, with numbers, gaps and motions |
+| [split.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/exploding-white-dwarfs-with-company/split.csv) | The brightness groups of MGAB-V980 and TCP J20560448+3052287 |
+| [split2.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/exploding-white-dwarfs-with-company/split2.csv) | The same for V345 Pavonis, VZ Sextantis and RX J0127.8+3808 |
+| [white_dwarf_pairs_111.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/exploding-white-dwarfs-with-company/white_dwarf_pairs_111.csv) | All 111 white dwarf pairs, also those with nothing |
 
 Gaps come from the visits in which Gaia saw both stars at the same moment, except for AN UMa, where it is the difference of the catalogue places.
 

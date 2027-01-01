@@ -15,7 +15,7 @@ When two stars are so close that they look like one dot, and only one of them ch
 | Misfit for one star / fixed gap / moving gap | 1,055 / 129 / 89 (81 visits) | 1,667 / 485 / 119 (92 visits) |
 | Parallax from the same fit | 0.73 ± 0.05 mas | 1.81 ± 0.03 mas |
 
-Measured places along the gap: [gaps.csv](gaps.csv).
+Measured places along the gap: [gaps.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hidden-companions/gaps.csv).
 
 ## Tol 26: a hot dead star and a companion behind dust
 A [study of 2018](https://arxiv.org/abs/1807.11707) found the very hot white dwarf and wrote that it remained to be investigated whether it has a low-luminosity companion. An earlier Hubble programme had noted that the visible light looks like a K dwarf and that there is warm dust.
@@ -42,7 +42,7 @@ My search did not know about that paper. It says:
 
 ![The two lights of V542 Cygni](v542_cyg.png)
 
-Values: [v542_cyg.csv](v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 18 to 30 times smaller, and none split into a steady and a changing light. Made-up flickering companions put into ordinary stars at this distance came back at 121 instead of 120 thousandths, in the right direction within 3 degrees, with the real star steady within 3 to 4 percent. Below about 60 thousandths the method fails.
+Values: [v542_cyg.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hidden-companions/v542_cyg.csv). Six ordinary stars went through the same two-point fit. The gain was 18 to 30 times smaller, and none split into a steady and a changing light. Made-up flickering companions put into ordinary stars at this distance came back at 121 instead of 120 thousandths, in the right direction within 3 degrees, with the real star steady within 3 to 4 percent. Below about 60 thousandths the method fails.
 
 Does the third star belong to the pair, or does it only stand behind it? It very likely belongs: by chance only about one star in 100,000 has a neighbour this bright this close (my own estimate from the number of stars there). The first and the second half of the data also give the same gap within 5 thousandths of an arcsecond, but the pair moves so slowly across the sky that this alone proves little. At the poorly known distance (parallax 0.8 ± 0.2 mas) the gap would be very roughly 160 times the Earth-Sun distance.
 

@@ -9,7 +9,7 @@ Gaia's fourth release (December 2026) splits far closer pairs than the third did
 **In short**
 
 - I looked at 11,050 TESS candidate stars and 2,227 more from NASA's planet archive. 315 stars with a live candidate or planet have a partner within 5 arcseconds and at about the same distance that Gaia's third release did not have, or had without a distance.
-- **94 of them are open planet candidates (82 "PC", 12 "APC") whose partner I found neither in the Washington Double Star Catalog nor in the companion table of ExoFOP**, the site where the TESS follow-up teams share their work. See [unlisted.csv](unlisted.csv).
+- **94 of them are open planet candidates (82 "PC", 12 "APC") whose partner I found neither in the Washington Double Star Catalog nor in the companion table of ExoFOP**, the site where the TESS follow-up teams share their work. See [unlisted.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hidden-partners/unlisted.csv).
 - For 80 of the 94 Gaia's third release saw one star only. 81 of the 94 pairs are closer than 1 arcsecond.
 - 81 of the 94 have no sharp picture on ExoFOP yet. Those are the ones where this list may save somebody time.
 - On the way I found that **16 angles in ExoFOP's companion table are mirrored left to right**, all from one Keck night. See below.
@@ -40,7 +40,7 @@ Three stars of my first list turned out to be in ExoFOP's table after all, with 
 | Right (entered again in 2024, other filter) | 1 |
 | Gaia does not show the companion | 2 |
 
-So every entry of the 2021 upload that can be tested is mirrored. The pictures themselves are fine: they show the companions where Gaia has them. Distances and brightness are not affected. Corrected angles are in [exofop-mirrored-angles.csv](exofop-mirrored-angles.csv). I ran the same test over ExoFOP's whole table: 1,734 of 9,685 entries can be tested this way, and no other night shows it. The only close thing is TOI 3523 on 7 June 2023, whose two mirrored entries were later followed by a right one.
+So every entry of the 2021 upload that can be tested is mirrored. The pictures themselves are fine: they show the companions where Gaia has them. Distances and brightness are not affected. Corrected angles are in [exofop-mirrored-angles.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hidden-partners/exofop-mirrored-angles.csv). I ran the same test over ExoFOP's whole table: 1,734 of 9,685 entries can be tested this way, and no other night shows it. The only close thing is TOI 3523 on 7 June 2023, whose two mirrored entries were later followed by a right one.
 
 ## What can be wrong
 
@@ -55,6 +55,6 @@ Gaia Collaboration, fourth release and its table of resolved pairs. ExoFOP and t
 
 A separate checker with its own program went through the table: all the numbers of 12 random rows came out the same, and it found the three ExoFOP rows that my first version (97 stars) had wrongly called unlisted.
 
-Files: [unlisted.csv](unlisted.csv) (the 94), [all_315.csv](all_315.csv) (all pairs, with who lists them), [exofop-mirrored-angles.csv](exofop-mirrored-angles.csv). Programs in [`code/hidden_partners`](../code/hidden_partners).
+Files: [unlisted.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hidden-partners/unlisted.csv) (the 94), [all_315.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hidden-partners/all_315.csv) (all pairs, with who lists them), [exofop-mirrored-angles.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hidden-partners/exofop-mirrored-angles.csv). Programs in [`code/hidden_partners`](../code/hidden_partners).
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

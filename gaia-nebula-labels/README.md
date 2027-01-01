@@ -27,9 +27,9 @@ Catalogued nebulae: the HASH list (Parker, Bojičić and Frew 2016), 3,869 entri
 2. Use DR4's own nebula score, `classprob_espels_pne` in `ap_emission`. A score of 0.2 or more on a T Tauri, Be or Herbig label picks 60 stars, and 13 of them are catalogued nebulae. It is a hint, not a filter: it finds only 13 of the 54 mislabelled ones in the main table.
 3. Mind the flag. 42 of the 63 wrong labels carry flag 3 or 4, which means "weak". 21 have a good flag of 0 to 2, so the flag alone does not save you.
 
-[score_020.csv](score_020.csv) lists all 64 stars with a score of 0.2 or more and some other label. 53 of them are already known as nebulae, symbiotic stars or novae, or are on another published list. 11 are on no list I have, which does not mean that nobody knows them.
+[score_020.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/gaia-nebula-labels/score_020.csv) lists all 64 stars with a score of 0.2 or more and some other label. 53 of them are already known as nebulae, symbiotic stars or novae, or are on another published list. 11 are on no list I have, which does not mean that nobody knows them.
 
-[known_nebulae.csv](known_nebulae.csv) has all 128 nebulae with a label in either release.
+[known_nebulae.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/gaia-nebula-labels/known_nebulae.csv) has all 128 nebulae with a label in either release.
 
 ## Why? Possible cause, not tested
 The computer sorter learns from examples. DR4's learned from 23 nebulae against 2,564 T Tauri stars ([Table 2 of the Gaia team's paper](https://arxiv.org/abs/2612.06096)). DR3's learned from 126 against 161 ([documentation](https://gea.esac.esa.int/archive/documentation/GDR3/Data_analysis/chap_cu8par/sec_cu8par_apsis/ssec_cu8par_apsis_espels.html)). The method changed in other ways too.

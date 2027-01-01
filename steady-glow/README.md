@@ -14,7 +14,7 @@ Five dusty stars dim and brighten, mostly without a clear pattern, by a factor o
 | J0512+1641 | 3394744250999062528 | 15.7 to 17.6 | 17 sigma | calcium probably in emission |
 | J1838+0818 | 4479015857365129856 | 14.7 to 15.9 | 11 sigma | calcium in absorption |
 
-Positions and numbers: [stars.csv](stars.csv).
+Positions and numbers: [stars.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/steady-glow/stars.csv).
 
 **If you have a telescope with a spectrograph:** one slit spectrum from 370 to 700 nm, resolution 2,000 or better, taken while the star is faint. It gives the oxygen lines at 436, 496 and 501 nm, hydrogen, nitrogen, helium, the type of the star, and lithium, which would show youth. J1405-6438 is the brightest and the best one to start with.
 

@@ -55,7 +55,7 @@ Seven of the eleven were not on this page before. I had planned to show new pair
 - **My search misses faint companions.** Nine of the ten clean ones get a gain of practically zero. One gets 14: J2050+1158 (Gaia DR4 1757894865458952960), with a second light of only 3 % at 0.101" and 42°. It was found by his program and not by mine. It holds when the passes are split in two (0.096" at 36° and 0.105" at 47°). With the directions of the passes shuffled, 24 runs gave gains of up to 5.1, always at 2 % light, so for companions this faint the limit of 5 alone is not enough. With made-up companions that faint, my search sees only 1 in 50.
 - **Some of my "hot" stars are not hot.** Ten of the 20 only looked hot, because light from a brighter star next to them had leaked into Gaia's colour measurement. Six of these get more than 5, from that neighbour's light or from a wider companion. They are in the table file and mean nothing for this page. I then checked all 8,053 stars on my list: 755 are of this kind, and they are out now. All eleven pairs pass that check.
 
-One star is missing: at magnitude 13.02 it gets another kind of image from Gaia, which this program does not read. So there are 30 answers, not 31. All of them are in [outside_check.csv](outside_check.csv).
+One star is missing: at magnitude 13.02 it gets another kind of image from Gaia, which this program does not read. So there are 30 answers, not 31. All of them are in [outside_check.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hot-stars-with-company/outside_check.csv).
 
 Both programs read the same Gaia data. So a mistake in my program is now very unlikely, but a fault in the data themselves is not ruled out. A picture from another telescope would still be the best proof.
 
@@ -63,7 +63,7 @@ Both programs read the same Gaia data. So a mistake in my program is now very un
 
 His program also measures how the second star moves against the first. A star that only happens to stand far behind would be left behind while the hot star moves on. I fixed the rule first (errors taken four times larger than printed, and 1 thousandth of an arcsecond a year of doubt in the catalogue's motion). Then I tested it on 14 single hot stars with made-up companions: of 14 real partners it called 11 right and left 3 open, of 14 strangers it called 13 right and left 1 open. It got none wrong.
 
-**Four of the eleven travel along**: J1539+0933, J1359-3054, J1420-7331 and J2229+2643. **Two more are likely**: J1646-6323 and J1634+2144. Their numbers look just as good, but their second stars have only a tenth of the light. The author of the program warns that motions of such faint stars can be wrong, and in my own test runs they were typically off by 2.4 thousandths of an arcsecond a year, against 0.8 for brighter ones. (Until 31 December, 9 a.m. New York time, this page counted these two as shown.) In J1646-6323 the hot star moves 11.0 thousandths of an arcsecond a year, the second one differs from that by only 1.1 ± 0.7. My own, coarser test had leaned to a stranger there. It was wrong. The other five move too slowly to say. None is called a stranger. The numbers are in [motion.csv](motion.csv).
+**Four of the eleven travel along**: J1539+0933, J1359-3054, J1420-7331 and J2229+2643. **Two more are likely**: J1646-6323 and J1634+2144. Their numbers look just as good, but their second stars have only a tenth of the light. The author of the program warns that motions of such faint stars can be wrong, and in my own test runs they were typically off by 2.4 thousandths of an arcsecond a year, against 0.8 for brighter ones. (Until 31 December, 9 a.m. New York time, this page counted these two as shown.) In J1646-6323 the hot star moves 11.0 thousandths of an arcsecond a year, the second one differs from that by only 1.1 ± 0.7. My own, coarser test had leaned to a stranger there. It was wrong. The other five move too slowly to say. None is called a stranger. The numbers are in [motion.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hot-stars-with-company/motion.csv).
 
 ## 49 more pairs
 
@@ -117,7 +117,7 @@ The 23 brighter ones:
 | J0739+1758 | 671353867118310528 | 14.9 | 0.182" | 171° | 5 % | 154 | 1° | open |
 | J0054+0605 | 2553323049193849856 | 16.1 | 0.085" | 136° | 5 % | 26 | 0° | open |
 
-All of them, with every number, are in [more_pairs.csv](more_pairs.csv).
+All of them, with every number, are in [more_pairs.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hot-stars-with-company/more_pairs.csv).
 
 ## Is the cool star the one that did it?
 
@@ -146,7 +146,7 @@ The question is old. [Heber and others (2002)](https://arxiv.org/abs/astro-ph/02
 | J1813+0653 | 4478006677464647040 | He-sdOB + K3V | 0.158" | 2 % | 8 % | 20 | 0° | **new** | open |
 | J2127+3118 | 1853416896629422464 | sdB + K7V | 0.137" | 2 % | 6 % | 20 | 0° | **new** | likely |
 
-**The 15 brightest.** *Added later the same day.* Stars brighter than magnitude 13 need another part of Marquart's program, which reads the full pictures. Of these 15, one has a second star: J0107+5110 (Gaia DR4 404392370879544576), 0.139" apart. Marquart's own catalogue already has that pair. Its second star has 4 % of the light where the spectrum asks for 68 %, so it looks like a third star, with the cool star of the spectrum still close in. The other 14 show nothing: the program gains at most 0.14 per picture strip, against 2.26 for the pair. Normal doubles would give about 4 of 15. Together with the 112 above that makes 11 of 127, where normal doubles would give about 26. All 15 are in [cool_partner_bright.csv](cool_partner_bright.csv).
+**The 15 brightest.** *Added later the same day.* Stars brighter than magnitude 13 need another part of Marquart's program, which reads the full pictures. Of these 15, one has a second star: J0107+5110 (Gaia DR4 404392370879544576), 0.139" apart. Marquart's own catalogue already has that pair. Its second star has 4 % of the light where the spectrum asks for 68 %, so it looks like a third star, with the cool star of the spectrum still close in. The other 14 show nothing: the program gains at most 0.14 per picture strip, against 2.26 for the pair. Normal doubles would give about 4 of 15. Together with the 112 above that makes 11 of 127, where normal doubles would give about 26. All 15 are in [cool_partner_bright.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hot-stars-with-company/cool_partner_bright.csv).
 
 One correction to my own rule: I had written down a limit of 5 before I ran these 15. That number belongs to the program for faint stars. The one for bright stars counts differently, and even the known pair would have failed. I now use 0.25, the figure Marquart gives for these fits. Any limit from 0.15 to 2.2 gives the same answer. I haven't planted test stars in these 15.
 
@@ -156,7 +156,7 @@ One correction to my own rule: I had written down a limit of 5 before I ran thes
 - The 131 stars were picked with the help of Gaia's positions. Pairs that spoil those positions may have been left out, so 10 can be too low.
 - Of the 131 stars, 4 have the light of a brighter neighbour mixed into their colours. They are left out.
 
-All 112 stars are in [cool_partner_test.csv](cool_partner_test.csv).
+All 112 stars are in [cool_partner_test.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hot-stars-with-company/cool_partner_test.csv).
 
 ## J1539+0933: the two stars travel together
 
@@ -188,7 +188,7 @@ If one star of a merged pair gets brighter, the merged dot moves a little toward
 
 So the rhythm belongs to the bright star, and the star 0.09" away is a third one. It [travels along](#do-the-two-stars-travel-together). At the distance Gaia gives (about 880 parsecs) it's at least 75 to 80 times as far from the pair as the Earth is from the Sun.
 
-**Weak spots.** The shift is 3.2 times its error. I had asked for 3 before I looked. A first try with the brightness of the two stars in the strips leaned the same way but was too noisy to decide. That one star of the pair is a white dwarf with a red dwarf comes from the DESI spectrum, not from me. I found no mention of the third star, but I couldn't search every star database with a program. The numbers behind the picture are in [triple_light.csv](triple_light.csv) and [triple_position.csv](triple_position.csv).
+**Weak spots.** The shift is 3.2 times its error. I had asked for 3 before I looked. A first try with the brightness of the two stars in the strips leaned the same way but was too noisy to decide. That one star of the pair is a white dwarf with a red dwarf comes from the DESI spectrum, not from me. I found no mention of the third star, but I couldn't search every star database with a program. The numbers behind the picture are in [triple_light.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hot-stars-with-company/triple_light.csv) and [triple_position.csv](https://raw.githubusercontent.com/yoitsblang/planet-finds/main/hot-stars-with-company/triple_position.csv).
 
 ## How far apart are they really?
 
