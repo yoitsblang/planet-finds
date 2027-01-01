@@ -31,6 +31,8 @@ So the search is good for third stars between about 0.08 and 0.35 arcseconds tha
 - 30 systems that other groups have published since then (most of BH27 to BH52, and a few more). BH42 is one of them.
 - 7 brighter ones with another part of the same program: BH2, BH3, BH12, BH15, BH17, BH29, BH37. Nothing there. Test stars around these came back in 21 of 21 tries: 10 % of the light at 0.08 arcseconds, 3 % at 0.15 and at 0.3. Marquart's own catalogue covers stars this bright and lists none of them as a pair.
 
+- Added on 31 December, evening: 42 of the 43 bright candidates that were still missing (magnitude 6 to 13), with the same program as the 7 brighter ones. 21 of them are called uncertain and 21 refuted. None reaches the limit. The strongest is BHOI-080 with 1.5 of the 5 I ask for, at 0.02 arcseconds and very red, so it means nothing. Next is BHOI-078 with 1.2, at 0.19 arcseconds and 2 % of the light. I put no test stars around these 42, so this is a weaker "no" than for the others, and they are not in the numbers above. They are in `bright_candidates.csv`.
+
 ## What it means
 
 Only one of these systems has a third star of this kind. For 25 of the 26 solid ones the images would show even a third star with 3 % of the light at 0.15 and at 0.3 arcseconds. None is there. So at most about 11 % of such systems can have one there (95 % confidence).
@@ -67,6 +69,7 @@ If the unseen body shone a little, the image would be stretched, and the stretch
 - `systems.csv`: all 106 systems with the best second star the program could find, and how little it helps
 - `test_stars.csv`: every test star I put in, and what came back
 - `bright_systems.csv`: the same for the 7 brighter systems, real images and test stars
+- `bright_candidates.csv`: the 42 bright candidates added last
 - `how_dark.csv`: the second question, with the control stars
 
 This work has made use of data from the European Space Agency (ESA) mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC).
